@@ -8,10 +8,7 @@ OSCAL is develped by NIST as a standardized, data-centric framework that can be 
 + [OSCAL Github Repo](https://github.com/usnistgov/OSCAL)
 + [CIS Workbench](https://workbench.cisecurity.org/)
 
-# Status : Work in Progress
-Please note: this documentation is a work in progress. If you have questions or suggestions, please [create an issue](https://bitbucket.org/cis-it-workspace/cis-controls-v8.1_oscal/issues) with a full description of your question or idea.
 
 # Getting Help
-If you need help understanding and following this process, please email your questions to [Controls Info](mailto:controlsinfo@cisecurity.org).
-If you encounter issues or have ideas for improving this process, please [create an issue](https://bitbucket.org/cis-it-workspace/cis-controls-v8.1_oscal/issues) with a full description of your issue or idea.
+If you need help understanding and following this process, or encounter issues or have ideas for improving this process, please email your questions to [Controls Info](mailto:controlsinfo@cisecurity.org).
 
