@@ -1,11 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <catalog
-  xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="a170a8af-ab25-41a5-bb19-36cb3098b268">
+  xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="3a02644e-5b64-4caf-a286-24fcd13affde">
   <metadata>
     <title>CIS Controls</title>
-    <last-modified>2025-04-09T20:48:00-00:00</last-modified>
-    <version>8.1.1</version>
+    <last-modified>2025-04-09T20:56:45-00:00</last-modified>
+    <version>8.1.2</version>
     <oscal-version>1.1.3</oscal-version>
+    <revisions>
+      <revision>
+        <title>CIS Controls</title>
+        <last-modified>2025-04-09T20:48:00-00:00</last-modified>
+        <version>8.1.1</version>
+        <oscal-version>1.0.4</oscal-version>
+        <link rel="version-history" href="#a170a8af-ab25-41a5-bb19-36cb3098b268"/>
+        <remarks>
+          <p>This revision of the CIS Controls in OSCAL incorporates revisions included in the CIS Controls v8.1.</p>
+        </remarks>
+      </revision>
+      <revision>
+        <title>CIS Controls</title>
+        <last-modified>2020-09-20T12:10:00.001-04:00</last-modified>
+        <version>8.0</version>
+        <oscal-version>1.0.4</oscal-version>
+        <link rel="version-history" href="#e95fb23c-57d2-495f-8ab5-2c6b3152bcee"/>
+        <remarks>
+          <p>This is the first release of the CIS Controls in OSCAL.</p>
+        </remarks>
+      </revision>
+    </revisions>
+    <prop ns="https://cisecurity.org/ns/oscal" name="controls-version" value="8.1"/>
     <prop name="keywords" value="control, assessment"/>
     <link rel="alternate" href="#4b0e0260-8212-40de-9354-9fa6d0508865"/>
     <link rel="reference" href="#ef4c23e3-3f1b-40db-958b-96bb56f26215"/>
@@ -31,12 +54,12 @@
       <control id="cisc-001.001">
         <title>Establish and Maintain Detailed Enterprise Asset Inventory</title>
         <prop name="label" value="CIS Safeguard 1.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <link rel="reference" href="#68033664-1b0d-4ded-b5d2-daa770d6ca55"/>
         <part name="statement" id="cisc-001.001_stmt">
@@ -72,12 +95,12 @@
       <control id="cisc-001.002">
         <title>Address Unauthorized Assets</title>
         <prop name="label" value="CIS Safeguard 1.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <link rel="reference" href="#68033664-1b0d-4ded-b5d2-daa770d6ca55"/>
         <link rel="required" href="#cisc-001.001"/>
@@ -102,11 +125,11 @@
       <control id="cisc-001.003">
         <title>Utilize an Active Discovery Tool</title>
         <prop name="label" value="CIS Safeguard 1.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="daily"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="daily"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-001.003_stmt">
           <p>Utilize an active discovery tool to identify assets connected to the enterprise's network.
@@ -125,11 +148,11 @@
       <control id="cisc-001.004">
         <title>Use Dynamic Host Configuration Protocol (DHCP) Logging to Update Enterprise Asset Inventory</title>
         <prop name="label" value="CIS Safeguard 1.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-001.004_stmt">
           <p>Use DHCP logging on all DHCP servers or Internet Protocol (IP) address management tools to
@@ -149,10 +172,10 @@
       <control id="cisc-001.005">
         <title>Use a Passive Asset Discovery Tool</title>
         <prop name="label" value="CIS Safeguard 1.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
         <link rel="required" href="#cisc-004.002"/>
         <link rel="required" href="#cisc-012.004"/>
         <part name="statement" id="cisc-001.005_stmt">
@@ -185,12 +208,12 @@
       <control id="cisc-002.001">
         <title>Establish and Maintain a Software Inventory</title>
         <prop name="label" value="CIS Safeguard 2.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <link rel="reference" href="#68033664-1b0d-4ded-b5d2-daa770d6ca55"/>
         <part name="statement" id="cisc-002.001_stmt">
@@ -216,12 +239,12 @@
       <control id="cisc-002.002">
         <title>Ensure Authorized Software is Currently Supported </title>
         <prop name="label" value="CIS Safeguard 2.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
         <link rel="reference" href="#68033664-1b0d-4ded-b5d2-daa770d6ca55"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-002.002_stmt">
@@ -251,12 +274,12 @@
       <control id="cisc-002.003">
         <title>Address Unauthorized Software</title>
         <prop name="label" value="CIS Safeguard 2.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
         <link rel="reference" href="#68033664-1b0d-4ded-b5d2-daa770d6ca55"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
@@ -277,10 +300,10 @@
       <control id="cisc-002.004">
         <title>Utilize Automated Software Inventory Tools</title>
         <prop name="label" value="CIS Safeguard 2.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.003"/>
         <part name="statement" id="cisc-002.004_stmt">
@@ -295,11 +318,11 @@
       <control id="cisc-002.005">
         <title>Allowlist Authorized Software</title>
         <prop name="label" value="CIS Safeguard 2.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-002.003"/>
@@ -321,11 +344,11 @@
       <control id="cisc-002.006">
         <title>Allowlist Authorized Libraries</title>
         <prop name="label" value="CIS Safeguard 2.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-002.005"/>
         <link rel="required" href="#cisc-004.002"/>
@@ -350,10 +373,10 @@
       <control id="cisc-002.007">
         <title>Allowlist Authorized Scripts</title>
         <prop name="label" value="CIS Safeguard 2.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="bi-annually"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-002.007_stmt">
@@ -390,12 +413,12 @@
       <control id="cisc-003.001">
         <title>Establish and Maintain a Data Management Process</title>
         <prop name="label" value="CIS Safeguard 3.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <part name="statement" id="cisc-003.001_stmt">
           <p>Establish and maintain a documented data management process. In the process, address data
@@ -420,12 +443,12 @@
       <control id="cisc-003.002">
         <title>Establish and Maintain a Data Inventory</title>
         <prop name="label" value="CIS Safeguard 3.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#68033664-1b0d-4ded-b5d2-daa770d6ca55"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-003.002_stmt">
@@ -449,11 +472,11 @@
       <control id="cisc-003.003">
         <title>Configure Data Access Control Lists</title>
         <prop name="label" value="CIS Safeguard 3.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-003.002"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-005.001"/>
@@ -475,11 +498,11 @@
       <control id="cisc-003.004">
         <title>Enforce Data Retention</title>
         <prop name="label" value="CIS Safeguard 3.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-003.001"/>
         <link rel="required" href="#cisc-003.002"/>
         <part name="statement" id="cisc-003.004_stmt">
@@ -499,11 +522,11 @@
       <control id="cisc-003.005">
         <title>Securely Dispose of Data</title>
         <prop name="label" value="CIS Safeguard 3.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-003.001"/>
         <link rel="required" href="#cisc-003.002"/>
         <part name="statement" id="cisc-003.005_stmt">
@@ -523,11 +546,11 @@
       <control id="cisc-003.006">
         <title>Encrypt Data on End-User Devices</title>
         <prop name="label" value="CIS Safeguard 3.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -546,11 +569,11 @@
       <control id="cisc-003.007">
         <title>Establish and Maintain a Data Classification Scheme</title>
         <prop name="label" value="CIS Safeguard 3.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-003.001"/>
         <link rel="required" href="#cisc-003.002"/>
         <part name="statement" id="cisc-003.007_stmt">
@@ -575,11 +598,11 @@
       <control id="cisc-003.008">
         <title>Document Data Flows</title>
         <prop name="label" value="CIS Safeguard 3.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-003.001"/>
         <link rel="required" href="#cisc-003.002"/>
         <part name="statement" id="cisc-003.008_stmt">
@@ -603,10 +626,10 @@
       <control id="cisc-003.009">
         <title>Encrypt Data on Removable Media</title>
         <prop name="label" value="CIS Safeguard 3.9"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -621,10 +644,10 @@
       <control id="cisc-003.010">
         <title>Encrypt Sensitive Data in Transit</title>
         <prop name="label" value="CIS Safeguard 3.10"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-003.002"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-003.010_stmt">
@@ -642,10 +665,10 @@
       <control id="cisc-003.011">
         <title>Encrypt Sensitive Data at Rest</title>
         <prop name="label" value="CIS Safeguard 3.11"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-003.011_stmt">
@@ -667,10 +690,10 @@
       <control id="cisc-003.012">
         <title>Segment Data Processing and Storage Based on Sensitivity</title>
         <prop name="label" value="CIS Safeguard 3.12"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-003.002"/>
         <link rel="required" href="#cisc-012.004"/>
         <part name="statement" id="cisc-003.012_stmt">
@@ -690,9 +713,9 @@
       <control id="cisc-003.013">
         <title>Deploy a Data Loss Prevention Solution</title>
         <prop name="label" value="CIS Safeguard 3.13"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-003.002"/>
         <part name="statement" id="cisc-003.013_stmt">
@@ -716,9 +739,9 @@
       <control id="cisc-003.014">
         <title>Log Sensitive Data Access</title>
         <prop name="label" value="CIS Safeguard 3.14"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -745,12 +768,12 @@
       <control id="cisc-004.001">
         <title>Establish and Maintain a Secure Configuration Process</title>
         <prop name="label" value="CIS Safeguard 4.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <link rel="reference" href="#13236c14-239f-42c9-a785-a47ba7cf1c86"/>
         <link rel="reference" href="#edb3da2b-8a7f-4fd2-9186-6d2953e74fe7"/>
@@ -776,12 +799,12 @@
       <control id="cisc-004.002">
         <title>Establish and Maintain a Secure Configuration Process for Network Infrastructure</title>
         <prop name="label" value="CIS Safeguard 4.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <link rel="reference" href="#13236c14-239f-42c9-a785-a47ba7cf1c86"/>
         <link rel="reference" href="#edb3da2b-8a7f-4fd2-9186-6d2953e74fe7"/>
@@ -806,11 +829,11 @@
       <control id="cisc-004.003">
         <title>Configure Automatic Session Locking on Enterprise Assets</title>
         <prop name="label" value="CIS Safeguard 4.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -835,11 +858,11 @@
       <control id="cisc-004.004">
         <title>Implement and Manage a Firewall on Servers</title>
         <prop name="label" value="CIS Safeguard 4.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -858,11 +881,11 @@
       <control id="cisc-004.005">
         <title>Implement and Manage a Firewall on End-User Devices</title>
         <prop name="label" value="CIS Safeguard 4.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -884,11 +907,11 @@
       <control id="cisc-004.006">
         <title>Securely Manage Enterprise Assets and Software</title>
         <prop name="label" value="CIS Safeguard 4.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -915,11 +938,11 @@
       <control id="cisc-004.007">
         <title>Manage Default Accounts on Enterprise Assets and Software</title>
         <prop name="label" value="CIS Safeguard 4.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-005.002"/>
@@ -939,10 +962,10 @@
       <control id="cisc-004.008">
         <title>Uninstall or Disable Unnecessary Services on Enterprise Assets and Software</title>
         <prop name="label" value="CIS Safeguard 4.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-004.008_stmt">
@@ -960,10 +983,10 @@
       <control id="cisc-004.009">
         <title>Configure Trusted DNS Servers on Enterprise Assets</title>
         <prop name="label" value="CIS Safeguard 4.9"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-004.009_stmt">
@@ -982,10 +1005,10 @@
       <control id="cisc-004.010">
         <title>Enforce Automatic Device Lockout on Portable End-User Devices</title>
         <prop name="label" value="CIS Safeguard 4.10"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-004.010_stmt">
@@ -1014,10 +1037,10 @@
       <control id="cisc-004.011">
         <title>Enforce Remote Wipe Capability on Portable End-User Devices</title>
         <prop name="label" value="CIS Safeguard 4.11"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-004.011_stmt">
@@ -1036,9 +1059,9 @@
       <control id="cisc-004.012">
         <title>Separate Enterprise Workspaces on Mobile End-User Devices</title>
         <prop name="label" value="CIS Safeguard 4.12"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -1069,12 +1092,12 @@
       <control id="cisc-005.001">
         <title>Establish and Maintain an Inventory of Accounts</title>
         <prop name="label" value="CIS Safeguard 5.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="quarterly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="quarterly"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-005.001_stmt">
           <p>Establish and maintain an inventory of all accounts managed in the enterprise. The inventory
@@ -1102,11 +1125,11 @@
       <control id="cisc-005.002">
         <title>Use Unique Passwords</title>
         <prop name="label" value="CIS Safeguard 5.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="reference" href="#35a2658c-7625-4f4a-8419-22e416c52b84"/>
         <part name="statement" id="cisc-005.002_stmt">
           <p>Use unique passwords for all enterprise assets. Best practice implementation includes, at a
@@ -1124,11 +1147,11 @@
       <control id="cisc-005.003">
         <title>Disable Dormant Accounts</title>
         <prop name="label" value="CIS Safeguard 5.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-005.001"/>
         <part name="statement" id="cisc-005.003_stmt">
           <p>Delete or disable any dormant accounts after a period of 45 days of inactivity, where
@@ -1142,11 +1165,11 @@
       <control id="cisc-005.004">
         <title>Restrict Administrator Privileges to Dedicated Administrator Accounts</title>
         <prop name="label" value="CIS Safeguard 5.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-005.001"/>
         <part name="statement" id="cisc-005.004_stmt">
           <p>Restrict administrator privileges to dedicated administrator accounts on enterprise assets.
@@ -1166,11 +1189,11 @@
       <control id="cisc-005.005">
         <title>Establish and Maintain an Inventory of Service Accounts</title>
         <prop name="label" value="CIS Safeguard 5.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="quarterly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="quarterly"/>
         <link rel="required" href="#cisc-006.006"/>
         <part name="statement" id="cisc-005.005_stmt">
           <p>Establish and maintain an inventory of service accounts. The inventory, at a minimum, must
@@ -1194,10 +1217,10 @@
       <control id="cisc-005.006">
         <title>Centralize Account Management</title>
         <prop name="label" value="CIS Safeguard 5.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-005.006_stmt">
@@ -1220,11 +1243,11 @@
       <control id="cisc-006.001">
         <title>Establish an Access Granting Process</title>
         <prop name="label" value="CIS Safeguard 6.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <part name="statement" id="cisc-006.001_stmt">
           <p>Establish and follow a documented process, preferably automated, for granting access to
@@ -1238,11 +1261,11 @@
       <control id="cisc-006.002">
         <title>Establish an Access Revoking Process</title>
         <prop name="label" value="CIS Safeguard 6.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <part name="statement" id="cisc-006.002_stmt">
           <p>Establish and follow a process, preferably automated, for revoking access to enterprise assets,
@@ -1263,11 +1286,11 @@
       <control id="cisc-006.003">
         <title>Require MFA for Externally-Exposed Applications</title>
         <prop name="label" value="CIS Safeguard 6.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-005.001"/>
@@ -1287,11 +1310,11 @@
       <control id="cisc-006.004">
         <title>Require MFA for Remote Network Access</title>
         <prop name="label" value="CIS Safeguard 6.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-006.004_stmt">
@@ -1305,11 +1328,11 @@
       <control id="cisc-006.005">
         <title>Require MFA for Administrative Access</title>
         <prop name="label" value="CIS Safeguard 6.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-005.001"/>
         <part name="statement" id="cisc-006.005_stmt">
@@ -1324,11 +1347,11 @@
       <control id="cisc-006.006">
         <title>Establish and Maintain an Inventory of Authentication and Authorization Systems</title>
         <prop name="label" value="CIS Safeguard 6.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-006.006_stmt">
@@ -1349,10 +1372,10 @@
       <control id="cisc-006.007">
         <title>Centralize Access Control</title>
         <prop name="label" value="CIS Safeguard 6.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-006.007_stmt">
@@ -1367,10 +1390,10 @@
       <control id="cisc-006.008">
         <title>Define and Maintain Role-Based Access Control</title>
         <prop name="label" value="CIS Safeguard 6.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-005.001"/>
         <part name="statement" id="cisc-006.008_stmt">
           <p>Define and maintain role-based access control, through determining and documenting the access
@@ -1405,12 +1428,12 @@
       <control id="cisc-007.001">
         <title>Establish and Maintain a Vulnerability Management Process</title>
         <prop name="label" value="CIS Safeguard 7.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <part name="statement" id="cisc-007.001_stmt">
           <p>Establish and maintain a documented vulnerability management process for enterprise assets.
@@ -1430,12 +1453,12 @@
       <control id="cisc-007.002">
         <title>Establish and Maintain a Remediation Process</title>
         <prop name="label" value="CIS Safeguard 7.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
         <part name="statement" id="cisc-007.002_stmt">
           <p>Establish and maintain a risk-based remediation strategy documented in a remediation process,
      with monthly, or more frequent, reviews.</p>
@@ -1453,12 +1476,12 @@
       <control id="cisc-007.003">
         <title>Perform Automated Operating System Patch Management</title>
         <prop name="label" value="CIS Safeguard 7.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -1479,12 +1502,12 @@
       <control id="cisc-007.004">
         <title>Perform Automated Application Patch Management</title>
         <prop name="label" value="CIS Safeguard 7.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -1505,11 +1528,11 @@
       <control id="cisc-007.005">
         <title>Perform Automated Vulnerability Scans of Internal Enterprise Assets</title>
         <prop name="label" value="CIS Safeguard 7.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="quarterly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="quarterly"/>
         <link rel="reference" href="#dab6ccea-c07f-4dc1-a720-0bf05a6dcc53"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
@@ -1534,11 +1557,11 @@
       <control id="cisc-007.006">
         <title>Perform Automated Vulnerability Scans of Externally-Exposed Enterprise Assets</title>
         <prop name="label" value="CIS Safeguard 7.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
         <link rel="reference" href="#dab6ccea-c07f-4dc1-a720-0bf05a6dcc53"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
@@ -1560,11 +1583,11 @@
       <control id="cisc-007.007">
         <title>Remediate Detected Vulnerabilities</title>
         <prop name="label" value="CIS Safeguard 7.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-007.007_stmt">
           <p>Remediate detected vulnerabilities in software through processes and tooling on a monthly, or
@@ -1591,12 +1614,12 @@
       <control id="cisc-008.001">
         <title>Establish and Maintain an Audit Log Management Process</title>
         <prop name="label" value="CIS Safeguard 8.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <part name="statement" id="cisc-008.001_stmt">
           <p>Establish and maintain a documented audit log management process that defines the enterprise's
@@ -1620,11 +1643,11 @@
       <control id="cisc-008.002">
         <title>Collect Audit Logs</title>
         <prop name="label" value="CIS Safeguard 8.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-008.001"/>
@@ -1645,11 +1668,11 @@
       <control id="cisc-008.003">
         <title>Ensure Adequate Audit Log Storage</title>
         <prop name="label" value="CIS Safeguard 8.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-008.003_stmt">
           <p>Ensure that logging destinations maintain adequate storage to comply with the enterprise's
@@ -1663,10 +1686,10 @@
       <control id="cisc-008.004">
         <title>Standardize Time Synchronization</title>
         <prop name="label" value="CIS Safeguard 8.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-008.004_stmt">
           <p>Standardize time synchronization. Configure at least two synchronized time sources across
@@ -1685,10 +1708,10 @@
       <control id="cisc-008.005">
         <title>Collect Detailed Audit Logs</title>
         <prop name="label" value="CIS Safeguard 8.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-008.005_stmt">
           <p>Configure detailed audit logging for enterprise assets containing sensitive data. Include event
@@ -1708,10 +1731,10 @@
       <control id="cisc-008.006">
         <title>Collect DNS Query Audit Logs</title>
         <prop name="label" value="CIS Safeguard 8.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-008.006_stmt">
@@ -1725,10 +1748,10 @@
       <control id="cisc-008.007">
         <title>Collect URL Request Audit Logs</title>
         <prop name="label" value="CIS Safeguard 8.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-008.007_stmt">
@@ -1742,10 +1765,10 @@
       <control id="cisc-008.008">
         <title>Collect Command-Line Audit Logs</title>
         <prop name="label" value="CIS Safeguard 8.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-008.008_stmt">
@@ -1763,10 +1786,10 @@
       <control id="cisc-008.009">
         <title>Centralize Audit Logs</title>
         <prop name="label" value="CIS Safeguard 8.9"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-008.009_stmt">
@@ -1785,10 +1808,10 @@
       <control id="cisc-008.010">
         <title>Retain Audit Logs</title>
         <prop name="label" value="CIS Safeguard 8.10"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-008.009"/>
         <part name="statement" id="cisc-008.010_stmt">
@@ -1807,11 +1830,11 @@
       <control id="cisc-008.011">
         <title>Conduct Audit Log Reviews</title>
         <prop name="label" value="CIS Safeguard 8.11"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
         <part name="statement" id="cisc-008.011_stmt">
           <p>Conduct reviews of audit logs to detect anomalies or abnormal events that could indicate a
      potential threat. Conduct reviews on a weekly, or more frequent, basis.</p>
@@ -1829,9 +1852,9 @@
       <control id="cisc-008.012">
         <title>Collect Service Provider Logs</title>
         <prop name="label" value="CIS Safeguard 8.12"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-015.001"/>
         <part name="statement" id="cisc-008.012_stmt">
@@ -1858,11 +1881,11 @@
       <control id="cisc-009.001">
         <title>Ensure Use of Only Fully Supported Browsers and Email Clients</title>
         <prop name="label" value="CIS Safeguard 9.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-009.001_stmt">
           <p>Ensure only fully supported browsers and email clients are allowed to execute in the
@@ -1882,11 +1905,11 @@
       <control id="cisc-009.002">
         <title>Use DNS Filtering Services</title>
         <prop name="label" value="CIS Safeguard 9.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="reference" href="#2e593067-66f2-4303-8dc4-e82089cd2bbd"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -1902,10 +1925,10 @@
       <control id="cisc-009.003">
         <title>Maintain and Enforce Network-Based URL Filters</title>
         <prop name="label" value="CIS Safeguard 9.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -1931,10 +1954,10 @@
       <control id="cisc-009.004">
         <title>Restrict Unnecessary or Unauthorized Browser and Email Client Extensions</title>
         <prop name="label" value="CIS Safeguard 9.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-009.004_stmt">
@@ -1949,10 +1972,10 @@
       <control id="cisc-009.005">
         <title>Implement DMARC</title>
         <prop name="label" value="CIS Safeguard 9.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-009.005_stmt">
           <p>To lower the chance of spoofed or modified emails from valid domains, implement DMARC policy
@@ -1967,10 +1990,10 @@
       <control id="cisc-009.006">
         <title>Block Unnecessary File Types</title>
         <prop name="label" value="CIS Safeguard 9.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-009.006_stmt">
@@ -1984,9 +2007,9 @@
       <control id="cisc-009.007">
         <title>Deploy and Maintain Email Server Anti-Malware Protections</title>
         <prop name="label" value="CIS Safeguard 9.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-009.007_stmt">
@@ -2013,11 +2036,11 @@
       <control id="cisc-010.001">
         <title>Deploy and Maintain Anti-Malware Software</title>
         <prop name="label" value="CIS Safeguard 10.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -2032,11 +2055,11 @@
       <control id="cisc-010.002">
         <title>Configure Automatic Anti-Malware Signature Updates</title>
         <prop name="label" value="CIS Safeguard 10.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-010.001"/>
         <part name="statement" id="cisc-010.002_stmt">
           <p>Configure automatic updates for anti-malware signature files on all enterprise assets.</p>
@@ -2049,11 +2072,11 @@
       <control id="cisc-010.003">
         <title>Disable Autorun and Autoplay for Removable Media</title>
         <prop name="label" value="CIS Safeguard 10.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-010.003_stmt">
@@ -2067,10 +2090,10 @@
       <control id="cisc-010.004">
         <title>Configure Automatic Anti-Malware Scanning of Removable Media</title>
         <prop name="label" value="CIS Safeguard 10.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-010.001"/>
         <part name="statement" id="cisc-010.004_stmt">
@@ -2084,10 +2107,10 @@
       <control id="cisc-010.005">
         <title>Enable Anti-Exploitation Features</title>
         <prop name="label" value="CIS Safeguard 10.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-010.005_stmt">
@@ -2106,10 +2129,10 @@
       <control id="cisc-010.006">
         <title>Centrally Manage Anti-Malware Software</title>
         <prop name="label" value="CIS Safeguard 10.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-010.001"/>
@@ -2124,10 +2147,10 @@
       <control id="cisc-010.007">
         <title>Use Behavior-Based Anti-Malware Software</title>
         <prop name="label" value="CIS Safeguard 10.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="reference" href="#d36b6d4f-27d1-4216-b0c5-6bb87e3cacc8"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
@@ -2151,12 +2174,12 @@
       <control id="cisc-011.001">
         <title>Establish and Maintain a Data Recovery Process</title>
         <prop name="label" value="CIS Safeguard 11.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <part name="statement" id="cisc-011.001_stmt">
           <p>Establish and maintain a documented data recovery process that includes detailed backup procedures. In the process, address the scope of
@@ -2179,12 +2202,12 @@
       <control id="cisc-011.002">
         <title>Perform Automated Backups</title>
         <prop name="label" value="CIS Safeguard 11.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="weekly"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -2205,11 +2228,11 @@
       <control id="cisc-011.003">
         <title>Protect Recovery Data</title>
         <prop name="label" value="CIS Safeguard 11.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-004.001"/>
@@ -2230,11 +2253,11 @@
       <control id="cisc-011.004">
         <title>Establish and Maintain an Isolated Instance of Recovery Data</title>
         <prop name="label" value="CIS Safeguard 11.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <part name="statement" id="cisc-011.004_stmt">
@@ -2253,11 +2276,11 @@
       <control id="cisc-011.005">
         <title>Test Data Recovery</title>
         <prop name="label" value="CIS Safeguard 11.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="quarterly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="quarterly"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-011.005_stmt">
           <p>Test backup recovery quarterly, or more frequently, for a sampling of in-scope enterprise
@@ -2285,12 +2308,12 @@
       <control id="cisc-012.001">
         <title>Ensure Network Infrastructure is Up-to-Date</title>
         <prop name="label" value="CIS Safeguard 12.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="monthly"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-012.001_stmt">
           <p>Ensure network infrastructure is kept up-to-date. Example implementations include running the
@@ -2313,10 +2336,10 @@
       <control id="cisc-012.002">
         <title>Establish and Maintain a Secure Network Architecture</title>
         <prop name="label" value="CIS Safeguard 12.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-012.004"/>
         <part name="statement" id="cisc-012.002_stmt">
@@ -2340,10 +2363,10 @@
       <control id="cisc-012.003">
         <title>Securely Manage Network Infrastructure</title>
         <prop name="label" value="CIS Safeguard 12.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.002"/>
         <link rel="required" href="#cisc-012.004"/>
@@ -2362,11 +2385,11 @@
       <control id="cisc-012.004">
         <title>Establish and Maintain Architecture Diagram(s)</title>
         <prop name="label" value="CIS Safeguard 12.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-012.004_stmt">
           <p>Establish and maintain architecture diagram(s) and/or other network system documentation.
      Review and update documentation annually, or when significant enterprise changes occur that
@@ -2385,10 +2408,10 @@
       <control id="cisc-012.005">
         <title>Centralize Network Authentication, Authorization, and Auditing (AAA)</title>
         <prop name="label" value="CIS Safeguard 12.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-012.005_stmt">
           <p>Centralize network AAA.</p>
@@ -2401,10 +2424,10 @@
       <control id="cisc-012.006">
         <title>Use of Secure Network Management and Communication Protocols</title>
         <prop name="label" value="CIS Safeguard 12.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-004.002"/>
         <link rel="required" href="#cisc-012.002"/>
         <part name="statement" id="cisc-012.006_stmt">
@@ -2421,10 +2444,10 @@
       <control id="cisc-012.007">
         <title>Ensure Remote Devices Utilize a VPN and are Connecting to an Enterprise's AAA Infrastructure</title>
         <prop name="label" value="CIS Safeguard 12.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <link rel="required" href="#cisc-012.005"/>
@@ -2440,9 +2463,9 @@
       <control id="cisc-012.008">
         <title>Establish and Maintain Dedicated Computing Resources for All Administrative Work</title>
         <prop name="label" value="CIS Safeguard 12.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.002"/>
         <part name="statement" id="cisc-012.008_stmt">
@@ -2471,10 +2494,10 @@
       <control id="cisc-013.001">
         <title>Centralize Security Event Alerting</title>
         <prop name="label" value="CIS Safeguard 13.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-013.001_stmt">
@@ -2494,10 +2517,10 @@
       <control id="cisc-013.002">
         <title>Deploy a Host-Based Intrusion Detection Solution</title>
         <prop name="label" value="CIS Safeguard 13.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-013.002_stmt">
@@ -2512,10 +2535,10 @@
       <control id="cisc-013.003">
         <title>Deploy a Network Intrusion Detection Solution</title>
         <prop name="label" value="CIS Safeguard 13.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="reference" href="#925d3755-46b9-48e8-b8a7-47bda1fe4f09"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-012.004"/>
@@ -2535,10 +2558,10 @@
       <control id="cisc-013.004">
         <title>Perform Traffic Filtering Between Network Segments</title>
         <prop name="label" value="CIS Safeguard 13.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-013.004_stmt">
           <p>Perform traffic filtering between network segments, where appropriate.</p>
         </part>
@@ -2550,10 +2573,10 @@
       <control id="cisc-013.005">
         <title>Manage Access Control for Remote Assets</title>
         <prop name="label" value="CIS Safeguard 13.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-006.006"/>
@@ -2576,10 +2599,10 @@
       <control id="cisc-013.006">
         <title>Collect Network Traffic Flow Logs </title>
         <prop name="label" value="CIS Safeguard 13.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-004.002"/>
         <link rel="required" href="#cisc-012.004"/>
@@ -2595,9 +2618,9 @@
       <control id="cisc-013.007">
         <title>Deploy a Host-Based Intrusion Prevention Solution</title>
         <prop name="label" value="CIS Safeguard 13.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="devices"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="reference" href="#d36b6d4f-27d1-4216-b0c5-6bb87e3cacc8"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-002.001"/>
@@ -2617,9 +2640,9 @@
       <control id="cisc-013.008">
         <title>Deploy a Network Intrusion Prevention Solution</title>
         <prop name="label" value="CIS Safeguard 13.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <link rel="required" href="#cisc-012.004"/>
         <part name="statement" id="cisc-013.008_stmt">
@@ -2637,9 +2660,9 @@
       <control id="cisc-013.009">
         <title>Deploy Port-Level Access Control</title>
         <prop name="label" value="CIS Safeguard 13.9"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-001.001"/>
         <part name="statement" id="cisc-013.009_stmt">
           <p>Deploy port-level access control. Port-level access control utilizes 802.1x, or similar network
@@ -2659,9 +2682,9 @@
       <control id="cisc-013.010">
         <title>Perform Application Layer Filtering</title>
         <prop name="label" value="CIS Safeguard 13.10"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-013.010_stmt">
           <p>Perform application layer filtering. Example implementations include a filtering proxy,
      application layer firewall, or gateway.</p>
@@ -2677,9 +2700,9 @@
       <control id="cisc-013.011">
         <title>Tune Security Event Alerting Thresholds</title>
         <prop name="label" value="CIS Safeguard 13.11"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-013.011_stmt">
           <p>Tune security event alerting thresholds monthly, or more frequently.</p>
         </part>
@@ -2710,12 +2733,12 @@
       <control id="cisc-014.001">
         <title>Establish and Maintain a Security Awareness Program</title>
         <prop name="label" value="CIS Safeguard 14.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#64c3d97a-6549-4f2a-a99d-bb45d36ffefe"/>
         <part name="statement" id="cisc-014.001_stmt">
           <p>Establish and maintain a security awareness program. The purpose of a security awareness
@@ -2740,11 +2763,11 @@
       <control id="cisc-014.002">
         <title>Train Workforce Members to Recognize Social Engineering Attacks</title>
         <prop name="label" value="CIS Safeguard 14.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-014.002_stmt">
           <p>Train workforce members to recognize social engineering attacks, such as phishing, business
      email compromise (BEC), pretexting, and tailgating.</p>
@@ -2757,11 +2780,11 @@
       <control id="cisc-014.003">
         <title>Train Workforce Members on Authentication Best Practices</title>
         <prop name="label" value="CIS Safeguard 14.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-014.003_stmt">
           <p>Train workforce members on authentication best practices. Example topics include MFA, password
      composition, and credential management.</p>
@@ -2777,11 +2800,11 @@
       <control id="cisc-014.004">
         <title>Train Workforce on Data Handling Best Practices</title>
         <prop name="label" value="CIS Safeguard 14.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-014.004_stmt">
           <p>Train workforce members on how to identify and properly store, transfer, archive, and destroy
      sensitive data. This also includes training workforce members on clear screen and desk best
@@ -2802,11 +2825,11 @@
       <control id="cisc-014.005">
         <title>Train Workforce Members on Causes of Unintentional Data Exposure</title>
         <prop name="label" value="CIS Safeguard 14.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-014.005_stmt">
           <p>Train workforce members to be aware of causes for unintentional data exposure. Example topics
      include mis-delivery of sensitive data, losing a portable end-user device, or publishing data
@@ -2823,11 +2846,11 @@
       <control id="cisc-014.006">
         <title>Train Workforce Members on Recognizing and Reporting Security Incidents</title>
         <prop name="label" value="CIS Safeguard 14.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-014.006_stmt">
           <p>Train workforce members to be able to recognize a potential incident and be able to report such
      an incident.</p>
@@ -2840,11 +2863,11 @@
       <control id="cisc-014.007">
         <title>Train Workforce on How to Identify and Report if Their Enterprise Assets are Missing Security Updates</title>
         <prop name="label" value="CIS Safeguard 14.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-014.007_stmt">
           <p>Train workforce to understand how to verify and report out-of-date software patches or any
      failures in automated processes and tools. Part of this training should include notifying IT
@@ -2863,11 +2886,11 @@
       <control id="cisc-014.008">
         <title>Train Workforce on the Dangers of Connecting to and Transmitting Enterprise Data Over Insecure Networks</title>
         <prop name="label" value="CIS Safeguard 14.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-014.008_stmt">
           <p>Train workforce members on the dangers of connecting to, and transmitting data over, insecure
      networks for enterprise activities. If the enterprise has remote workers, training must include
@@ -2886,10 +2909,10 @@
       <control id="cisc-014.009">
         <title>Conduct Role-Specific Security Awareness and Skills Training</title>
         <prop name="label" value="CIS Safeguard 14.9"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-014.009_stmt">
           <p>Conduct role-specific security awareness and skills training. Example implementations include
      secure system administration courses for IT professionals, OWASP® Top 10 vulnerability
@@ -2917,12 +2940,12 @@
       <control id="cisc-015.001">
         <title>Establish and Maintain an Inventory of Service Providers</title>
         <prop name="label" value="CIS Safeguard 15.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-015.001_stmt">
           <p>Establish and maintain an inventory of service providers. The inventory is to list all known
      service providers, include classification(s), and designate an enterprise contact for each
@@ -2945,11 +2968,11 @@
       <control id="cisc-015.002">
         <title>Establish and Maintain a Service Provider Management Policy</title>
         <prop name="label" value="CIS Safeguard 15.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-015.002_stmt">
           <p>Establish and maintain a service provider management policy. Ensure the policy addresses the
      classification, inventory, assessment, monitoring, and decommissioning of service providers.
@@ -2972,11 +2995,11 @@
       <control id="cisc-015.003">
         <title>Classify Service Providers</title>
         <prop name="label" value="CIS Safeguard 15.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-015.001"/>
         <link rel="required" href="#cisc-015.002"/>
         <part name="statement" id="cisc-015.003_stmt">
@@ -3001,10 +3024,10 @@
       <control id="cisc-015.004">
         <title>Ensure Service Provider Contracts Include Security Requirements</title>
         <prop name="label" value="CIS Safeguard 15.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-015.001"/>
         <link rel="required" href="#cisc-015.002"/>
         <part name="statement" id="cisc-015.004_stmt">
@@ -3034,10 +3057,10 @@
       <control id="cisc-015.005">
         <title>Assess Service Providers</title>
         <prop name="label" value="CIS Safeguard 15.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-015.005_stmt">
           <p>Assess service providers consistent with the enterprise's service provider management policy.
      Assessment scope may vary based on classification(s), and may include review of standardized
@@ -3062,9 +3085,9 @@
       <control id="cisc-015.006">
         <title>Monitor Service Providers</title>
         <prop name="label" value="CIS Safeguard 15.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-015.001"/>
         <link rel="required" href="#cisc-015.002"/>
         <part name="statement" id="cisc-015.006_stmt">
@@ -3083,9 +3106,9 @@
       <control id="cisc-015.007">
         <title>Securely Decommission Service Providers</title>
         <prop name="label" value="CIS Safeguard 15.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="data"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-015.001"/>
         <link rel="required" href="#cisc-015.002"/>
         <part name="statement" id="cisc-015.007_stmt">
@@ -3116,11 +3139,11 @@
       <control id="cisc-016.001">
         <title>Establish and Maintain a Secure Application Development Process</title>
         <prop name="label" value="CIS Safeguard 16.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-016.001_stmt">
           <p>Establish and maintain a secure application development process. In the process, address such
      items as: secure application design standards, secure coding practices, developer training,
@@ -3144,10 +3167,10 @@
       <control id="cisc-016.002">
         <title>Establish and Maintain a Process to Accept and Address Software Vulnerabilities</title>
         <prop name="label" value="CIS Safeguard 16.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-016.002_stmt">
           <p>Establish and maintain a process to accept and address reports of software vulnerabilities,
      including providing a means for external entities to report. The process is to include such
@@ -3180,10 +3203,10 @@
       <control id="cisc-016.003">
         <title>Perform Root Cause Analysis on Security Vulnerabilities</title>
         <prop name="label" value="CIS Safeguard 16.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-016.002"/>
         <part name="statement" id="cisc-016.003_stmt">
           <p>Perform root cause analysis on security vulnerabilities. When reviewing vulnerabilities, root
@@ -3199,10 +3222,10 @@
       <control id="cisc-016.004">
         <title>Establish and Manage an Inventory of Third-Party Software Components</title>
         <prop name="label" value="CIS Safeguard 16.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="identify"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-016.004_stmt">
           <p>Establish and manage an updated inventory of third-party components used in development, often
@@ -3227,10 +3250,10 @@
       <control id="cisc-016.005">
         <title>Use Up-to-Date and Trusted Third-Party Software Components</title>
         <prop name="label" value="CIS Safeguard 16.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-016.004"/>
         <part name="statement" id="cisc-016.005_stmt">
           <p>Use up-to-date and trusted third-party software components. When possible, choose established
@@ -3253,11 +3276,11 @@
       <control id="cisc-016.006">
         <title>Establish and Maintain a Severity Rating System and Process for Application Vulnerabilities</title>
         <prop name="label" value="CIS Safeguard 16.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-016.002"/>
         <part name="statement" id="cisc-016.006_stmt">
           <p>Establish and maintain a severity rating system and process for application vulnerabilities
@@ -3286,10 +3309,10 @@
       <control id="cisc-016.007">
         <title>Use Standard Hardening Configuration Templates for Application Infrastructure</title>
         <prop name="label" value="CIS Safeguard 16.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-004.001"/>
         <link rel="required" href="#cisc-004.002"/>
         <part name="statement" id="cisc-016.007_stmt">
@@ -3314,10 +3337,10 @@
       <control id="cisc-016.008">
         <title>Separate Production and Non-Production Systems</title>
         <prop name="label" value="CIS Safeguard 16.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <part name="statement" id="cisc-016.008_stmt">
           <p>Maintain separate environments for production and non-production systems.</p>
         </part>
@@ -3329,11 +3352,11 @@
       <control id="cisc-016.009">
         <title>Train Developers in Application Security Concepts and Secure Coding</title>
         <prop name="label" value="CIS Safeguard 16.9"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-016.009_stmt">
           <p>Ensure that all software development personnel receive training in writing secure code for
      their specific development environment and responsibilities. Training can include general
@@ -3360,10 +3383,10 @@
       <control id="cisc-016.010">
         <title>Apply Secure Design Principles in Application Architectures</title>
         <prop name="label" value="CIS Safeguard 16.10"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
 		<link rel="required" href="#cisc-016.001"/>
         <part name="statement" id="cisc-016.010_stmt">
           <p>Apply secure design principles in application architectures. Secure design principles include
@@ -3389,10 +3412,10 @@
       <control id="cisc-016.011">
         <title>Leverage Vetted Modules or Services for Application Security Components</title>
         <prop name="label" value="CIS Safeguard 16.11"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
 		<link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-016.011_stmt">
           <p>Leverage vetted modules or services for application security components, such as identity
@@ -3419,9 +3442,9 @@
       <control id="cisc-016.012">
         <title>Implement Code-Level Security Checks</title>
         <prop name="label" value="CIS Safeguard 16.12"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
 		<link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-016.012_stmt">
           <p>Apply static and dynamic analysis tools within the application life cycle to verify that secure
@@ -3435,9 +3458,9 @@
       <control id="cisc-016.013">
         <title>Conduct Application Penetration Testing</title>
         <prop name="label" value="CIS Safeguard 16.13"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
 		<link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-016.013_stmt">
           <p>Conduct application penetration testing. For critical applications, authenticated penetration
@@ -3457,9 +3480,9 @@
       <control id="cisc-016.014">
         <title>Conduct Threat Modeling</title>
         <prop name="label" value="CIS Safeguard 16.14"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="software"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
 		<link rel="required" href="#cisc-002.001"/>
         <part name="statement" id="cisc-016.014_stmt">
           <p>Conduct threat modeling. Threat modeling is the process of identifying and addressing
@@ -3489,12 +3512,12 @@
       <control id="cisc-017.001">
         <title>Designate Personnel to Manage Incident Handling</title>
         <prop name="label" value="CIS Safeguard 17.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-017.001_stmt">
           <p>Designate one key person, and at least one backup, who will manage the enterprise's incident
      handling process. Management personnel are responsible for the coordination and documentation
@@ -3522,12 +3545,12 @@
       <control id="cisc-017.002">
         <title>Establish and Maintain Contact Information for Reporting Security Incidents</title>
         <prop name="label" value="CIS Safeguard 17.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-017.002_stmt">
           <p>Establish and maintain contact information for parties that need to be informed of security
      incidents. Contacts may include internal staff, service providers, law enforcement, cyber
@@ -3551,12 +3574,12 @@
       <control id="cisc-017.003">
         <title>Establish and Maintain an Enterprise Process for Reporting Incidents</title>
         <prop name="label" value="CIS Safeguard 17.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="1"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-017.003_stmt">
           <p>Establish and maintain an documented enterprise process for the workforce to report security
      incidents. The process includes reporting timeframe, personnel to report to, mechanism for
@@ -3583,11 +3606,11 @@
       <control id="cisc-017.004">
         <title>Establish and Maintain an Incident Response Process</title>
         <prop name="label" value="CIS Safeguard 17.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <part name="statement" id="cisc-017.004_stmt">
           <p>Establish and maintain a documented incident response process that addresses roles and
      responsibilities, compliance requirements, and a communication plan. Review annually, or when
@@ -3609,11 +3632,11 @@
       <control id="cisc-017.005">
         <title>Assign Key Roles and Responsibilities</title>
         <prop name="label" value="CIS Safeguard 17.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="reference" href="#b84ff188-2db5-40d8-a3ba-59202e68c543"/>
         <link rel="required" href="#cisc-017.004"/>
         <part name="statement" id="cisc-017.005_stmt">
@@ -3634,11 +3657,11 @@
       <control id="cisc-017.006">
         <title>Define Mechanisms for Communicating During Incident Response</title>
         <prop name="label" value="CIS Safeguard 17.6"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="respond"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-017.004"/>
         <part name="statement" id="cisc-017.006_stmt">
           <p>Determine which primary and secondary mechanisms will be used to communicate and report during
@@ -3664,11 +3687,11 @@
       <control id="cisc-017.007">
         <title>Conduct Routine Incident Response Exercises</title>
         <prop name="label" value="CIS Safeguard 17.7"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-017.004"/>
         <part name="statement" id="cisc-017.007_stmt">
             <p>Plan and conduct routine incident response exercises and scenarios for key personnel involved
@@ -3692,10 +3715,10 @@
       <control id="cisc-017.008">
         <title>Conduct Post-Incident Reviews</title>
         <prop name="label" value="CIS Safeguard 17.8"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="users"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-017.004"/>
         <part name="statement" id="cisc-017.008_stmt">
             <p>Conduct post-incident reviews. Post-incident reviews help prevent incident recurrence through
@@ -3712,10 +3735,10 @@
       <control id="cisc-017.009">
         <title>Establish and Maintain Security Incident Thresholds</title>
         <prop name="label" value="CIS Safeguard 17.9"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="recover"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-017.004"/>
         <part name="statement" id="cisc-017.009_stmt">
             <p>Establish and maintain security incident thresholds, including, at a minimum, differentiating
@@ -3750,10 +3773,10 @@
       <control id="cisc-018.001">
         <title>Establish and Maintain a Penetration Testing Program</title>
         <prop name="label" value="CIS Safeguard 18.1"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="documentation"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="govern"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="reference" href="#c11ffac4-21c8-43fe-ba41-2813969bf9ea"/>
         <part name="statement" id="cisc-018.001_stmt">
             <p>Establish and maintain a penetration testing program appropriate to the size, complexity,
@@ -3774,11 +3797,11 @@
       <control id="cisc-018.002">
         <title>Perform Periodic External Penetration Tests</title>
         <prop name="label" value="CIS Safeguard 18.2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-018.001"/>
         <part name="statement" id="cisc-018.002_stmt">
             <p>Perform periodic external penetration tests based on program requirements, no less than
@@ -3809,10 +3832,10 @@
       <control id="cisc-018.003">
         <title>Remediate Penetration Test Findings</title>
         <prop name="label" value="CIS Safeguard 18.3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="2"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-018.002"/>
         <part name="statement" id="cisc-018.003_stmt">
             <p>Remediate penetration test findings based on the enterprise's documented vulnerability
@@ -3832,9 +3855,9 @@
       <control id="cisc-018.004">
         <title>Validate Security Measures</title>
         <prop name="label" value="CIS Safeguard 18.4"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="protect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
         <link rel="required" href="#cisc-018.001"/>
         <part name="statement" id="cisc-018.004_stmt">
             <p>Validate security measures after each penetration test. If deemed necessary, modify rulesets
@@ -3853,10 +3876,10 @@
       <control id="cisc-018.005">
         <title>Perform Periodic Internal Penetration Tests</title>
         <prop name="label" value="CIS Safeguard 18.5"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
-        <prop ns="https://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="asset-class" value="network"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="security-function" value="detect"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="implementation-group" value="3"/>
+        <prop ns="http://cisecurity.org/ns/oscal" name="frequency" value="annually"/>
         <link rel="required" href="#cisc-018.001"/>
         <part name="statement" id="cisc-018.005_stmt">
             <p>Perform periodic internal penetration tests based on program requirements, no less than
