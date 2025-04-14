@@ -1,12 +1,32 @@
 ---
 catalog:
-  uuid: a170a8af-ab25-41a5-bb19-36cb3098b268
+  uuid: 3a02644e-5b64-4caf-a286-24fcd13affde
   metadata:
     title: CIS Controls
-    last-modified: 2025-04-09T20:46:00Z
-    version: "8.1.1"
+    last-modified: 2025-04-09T20:56:45Z
+    version: 8.1.2
     oscal-version: 1.1.3
+    revisions:
+    - title: CIS Controls
+      last-modified: 2025-04-09T20:48:00Z
+      version: 8.1.1
+      oscal-version: 1.0.4
+      links:
+      - href: '#a170a8af-ab25-41a5-bb19-36cb3098b268'
+        rel: version-history
+      remarks: This revision of the CIS Controls in OSCAL incorporates revisions included in the CIS Controls v8.1.
+    - title: CIS Controls
+      last-modified: 2020-09-20T12:10:00.001-04:00
+      version: "8.0"
+      oscal-version: 1.0.4
+      links:
+      - href: '#e95fb23c-57d2-495f-8ab5-2c6b3152bcee'
+        rel: version-history
+      remarks: This is the first release of the CIS Controls in OSCAL.
     props:
+    - name: controls-version
+      ns: https://cisecurity.org/ns/oscal
+      value: "8.1"
     - name: keywords
       value: "control, assessment"
     links:
@@ -45,22 +65,22 @@ catalog:
         - name: label
           value: CIS Safeguard 1.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: bi-annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -98,22 +118,22 @@ catalog:
         - name: label
           value: CIS Safeguard 1.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: respond
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: weekly
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -147,19 +167,19 @@ catalog:
         - name: label
           value: CIS Safeguard 1.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: daily
         links:
         - href: '#cisc-004.001'
@@ -186,19 +206,19 @@ catalog:
         - name: label
           value: CIS Safeguard 1.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: weekly
         links:
         - href: '#cisc-001.001'
@@ -225,16 +245,16 @@ catalog:
         - name: label
           value: CIS Safeguard 1.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: weekly
         links:
         - href: '#cisc-004.002'
@@ -282,22 +302,22 @@ catalog:
         - name: label
           value: CIS Safeguard 2.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: bi-annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -329,22 +349,22 @@ catalog:
         - name: label
           value: CIS Safeguard 2.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: monthly
         links:
         - href: '#68033664-1b0d-4ded-b5d2-daa770d6ca55'
@@ -379,22 +399,22 @@ catalog:
         - name: label
           value: CIS Safeguard 2.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: respond
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: monthly
         links:
         - href: '#68033664-1b0d-4ded-b5d2-daa770d6ca55'
@@ -425,16 +445,16 @@ catalog:
         - name: label
           value: CIS Safeguard 2.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -457,19 +477,19 @@ catalog:
         - name: label
           value: CIS Safeguard 2.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: bi-annually
         links:
         - href: '#cisc-001.001'
@@ -502,19 +522,19 @@ catalog:
         - name: label
           value: CIS Safeguard 2.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: bi-annually
         links:
         - href: '#cisc-002.001'
@@ -548,16 +568,16 @@ catalog:
         - name: label
           value: CIS Safeguard 2.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: bi-annually
         links:
         - href: '#cisc-002.001'
@@ -610,22 +630,22 @@ catalog:
         - name: label
           value: CIS Safeguard 3.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -655,22 +675,22 @@ catalog:
         - name: label
           value: CIS Safeguard 3.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#68033664-1b0d-4ded-b5d2-daa770d6ca55'
@@ -702,19 +722,19 @@ catalog:
         - name: label
           value: CIS Safeguard 3.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-003.002'
@@ -745,19 +765,19 @@ catalog:
         - name: label
           value: CIS Safeguard 3.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-003.001'
@@ -786,19 +806,19 @@ catalog:
         - name: label
           value: CIS Safeguard 3.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-003.001'
@@ -827,19 +847,19 @@ catalog:
         - name: label
           value: CIS Safeguard 3.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -867,19 +887,19 @@ catalog:
         - name: label
           value: CIS Safeguard 3.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-003.001'
@@ -911,19 +931,19 @@ catalog:
         - name: label
           value: CIS Safeguard 3.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-003.001'
@@ -955,16 +975,16 @@ catalog:
         - name: label
           value: CIS Safeguard 3.9
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -989,16 +1009,16 @@ catalog:
         - name: label
           value: CIS Safeguard 3.10
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-003.002'
@@ -1024,16 +1044,16 @@ catalog:
         - name: label
           value: CIS Safeguard 3.11
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1062,16 +1082,16 @@ catalog:
         - name: label
           value: CIS Safeguard 3.12
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-003.002'
@@ -1100,13 +1120,13 @@ catalog:
         - name: label
           value: CIS Safeguard 3.13
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -1138,13 +1158,13 @@ catalog:
         - name: label
           value: CIS Safeguard 3.14
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1186,22 +1206,22 @@ catalog:
         - name: label
           value: CIS Safeguard 4.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -1238,22 +1258,22 @@ catalog:
         - name: label
           value: CIS Safeguard 4.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -1290,19 +1310,19 @@ catalog:
         - name: label
           value: CIS Safeguard 4.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1336,19 +1356,19 @@ catalog:
         - name: label
           value: CIS Safeguard 4.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1376,19 +1396,19 @@ catalog:
         - name: label
           value: CIS Safeguard 4.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1419,19 +1439,19 @@ catalog:
         - name: label
           value: CIS Safeguard 4.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1465,19 +1485,19 @@ catalog:
         - name: label
           value: CIS Safeguard 4.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1505,16 +1525,16 @@ catalog:
         - name: label
           value: CIS Safeguard 4.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1540,16 +1560,16 @@ catalog:
         - name: label
           value: CIS Safeguard 4.9
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1575,16 +1595,16 @@ catalog:
         - name: label
           value: CIS Safeguard 4.10
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1619,16 +1639,16 @@ catalog:
         - name: label
           value: CIS Safeguard 4.11
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1654,13 +1674,13 @@ catalog:
         - name: label
           value: CIS Safeguard 4.12
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1703,22 +1723,22 @@ catalog:
         - name: label
           value: CIS Safeguard 5.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: quarterly
         links:
         - href: '#cisc-002.001'
@@ -1751,19 +1771,19 @@ catalog:
         - name: label
           value: CIS Safeguard 5.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#35a2658c-7625-4f4a-8419-22e416c52b84'
@@ -1787,19 +1807,19 @@ catalog:
         - name: label
           value: CIS Safeguard 5.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-005.001'
@@ -1820,19 +1840,19 @@ catalog:
         - name: label
           value: CIS Safeguard 5.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-005.001'
@@ -1859,19 +1879,19 @@ catalog:
         - name: label
           value: CIS Safeguard 5.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: quarterly
         links:
         - href: '#cisc-006.006'
@@ -1901,16 +1921,16 @@ catalog:
         - name: label
           value: CIS Safeguard 5.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -1946,19 +1966,19 @@ catalog:
         - name: label
           value: CIS Safeguard 6.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -1979,19 +1999,19 @@ catalog:
         - name: label
           value: CIS Safeguard 6.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -2018,19 +2038,19 @@ catalog:
         - name: label
           value: CIS Safeguard 6.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -2058,19 +2078,19 @@ catalog:
         - name: label
           value: CIS Safeguard 6.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2093,19 +2113,19 @@ catalog:
         - name: label
           value: CIS Safeguard 6.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-004.001'
@@ -2128,19 +2148,19 @@ catalog:
         - name: label
           value: CIS Safeguard 6.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-001.001'
@@ -2169,16 +2189,16 @@ catalog:
         - name: label
           value: CIS Safeguard 6.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2201,16 +2221,16 @@ catalog:
         - name: label
           value: CIS Safeguard 6.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-005.001'
@@ -2253,22 +2273,22 @@ catalog:
         - name: label
           value: CIS Safeguard 7.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -2295,22 +2315,22 @@ catalog:
         - name: label
           value: CIS Safeguard 7.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: monthly
         parts:
         - id: cisc-007.002_stmt
@@ -2334,22 +2354,22 @@ catalog:
         - name: label
           value: CIS Safeguard 7.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: monthly
         links:
         - href: '#cisc-001.001'
@@ -2380,22 +2400,22 @@ catalog:
         - name: label
           value: CIS Safeguard 7.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: monthly
         links:
         - href: '#cisc-001.001'
@@ -2426,19 +2446,19 @@ catalog:
         - name: label
           value: CIS Safeguard 7.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: quarterly
         links:
         - href: '#dab6ccea-c07f-4dc1-a720-0bf05a6dcc53'
@@ -2474,19 +2494,19 @@ catalog:
         - name: label
           value: CIS Safeguard 7.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: monthly
         links:
         - href: '#dab6ccea-c07f-4dc1-a720-0bf05a6dcc53'
@@ -2519,19 +2539,19 @@ catalog:
         - name: label
           value: CIS Safeguard 7.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: respond
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: monthly
         links:
         - href: '#cisc-001.001'
@@ -2568,22 +2588,22 @@ catalog:
         - name: label
           value: CIS Safeguard 8.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -2613,19 +2633,19 @@ catalog:
         - name: label
           value: CIS Safeguard 8.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2656,19 +2676,19 @@ catalog:
         - name: label
           value: CIS Safeguard 8.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2689,16 +2709,16 @@ catalog:
         - name: label
           value: CIS Safeguard 8.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2725,16 +2745,16 @@ catalog:
         - name: label
           value: CIS Safeguard 8.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2761,16 +2781,16 @@ catalog:
         - name: label
           value: CIS Safeguard 8.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2793,16 +2813,16 @@ catalog:
         - name: label
           value: CIS Safeguard 8.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2825,16 +2845,16 @@ catalog:
         - name: label
           value: CIS Safeguard 8.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2860,16 +2880,16 @@ catalog:
         - name: label
           value: CIS Safeguard 8.9
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -2895,16 +2915,16 @@ catalog:
         - name: label
           value: CIS Safeguard 8.10
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-004.001'
@@ -2933,19 +2953,19 @@ catalog:
         - name: label
           value: CIS Safeguard 8.11
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: weekly
         parts:
         - id: cisc-008.011_stmt
@@ -2969,13 +2989,13 @@ catalog:
         - name: label
           value: CIS Safeguard 8.12
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-004.001'
@@ -3011,19 +3031,19 @@ catalog:
         - name: label
           value: CIS Safeguard 9.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -3050,19 +3070,19 @@ catalog:
         - name: label
           value: CIS Safeguard 9.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#2e593067-66f2-4303-8dc4-e82089cd2bbd'
@@ -3087,16 +3107,16 @@ catalog:
         - name: label
           value: CIS Safeguard 9.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3130,16 +3150,16 @@ catalog:
         - name: label
           value: CIS Safeguard 9.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3162,16 +3182,16 @@ catalog:
         - name: label
           value: CIS Safeguard 9.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -3192,16 +3212,16 @@ catalog:
         - name: label
           value: CIS Safeguard 9.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3224,13 +3244,13 @@ catalog:
         - name: label
           value: CIS Safeguard 9.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3269,19 +3289,19 @@ catalog:
         - name: label
           value: CIS Safeguard 10.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3306,19 +3326,19 @@ catalog:
         - name: label
           value: CIS Safeguard 10.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-010.001'
@@ -3339,19 +3359,19 @@ catalog:
         - name: label
           value: CIS Safeguard 10.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3374,16 +3394,16 @@ catalog:
         - name: label
           value: CIS Safeguard 10.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-004.001'
@@ -3406,16 +3426,16 @@ catalog:
         - name: label
           value: CIS Safeguard 10.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3441,16 +3461,16 @@ catalog:
         - name: label
           value: CIS Safeguard 10.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3475,16 +3495,16 @@ catalog:
         - name: label
           value: CIS Safeguard 10.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#d36b6d4f-27d1-4216-b0c5-6bb87e3cacc8'
@@ -3521,22 +3541,22 @@ catalog:
         - name: label
           value: CIS Safeguard 11.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -3566,22 +3586,22 @@ catalog:
         - name: label
           value: CIS Safeguard 11.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: recover
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: weekly
         links:
         - href: '#cisc-001.001'
@@ -3612,19 +3632,19 @@ catalog:
         - name: label
           value: CIS Safeguard 11.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3655,19 +3675,19 @@ catalog:
         - name: label
           value: CIS Safeguard 11.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: recover
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3693,19 +3713,19 @@ catalog:
         - name: label
           value: CIS Safeguard 11.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: recover
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: quarterly
         links:
         - href: '#cisc-001.001'
@@ -3745,22 +3765,22 @@ catalog:
         - name: label
           value: CIS Safeguard 12.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: monthly
         links:
         - href: '#cisc-001.001'
@@ -3790,16 +3810,16 @@ catalog:
         - name: label
           value: CIS Safeguard 12.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -3831,16 +3851,16 @@ catalog:
         - name: label
           value: CIS Safeguard 12.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -3868,19 +3888,19 @@ catalog:
         - name: label
           value: CIS Safeguard 12.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-012.004_stmt
@@ -3904,16 +3924,16 @@ catalog:
         - name: label
           value: CIS Safeguard 12.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -3934,16 +3954,16 @@ catalog:
         - name: label
           value: CIS Safeguard 12.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-004.002'
@@ -3969,16 +3989,16 @@ catalog:
         - name: label
           value: CIS Safeguard 12.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -4003,13 +4023,13 @@ catalog:
         - name: label
           value: CIS Safeguard 12.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -4048,16 +4068,16 @@ catalog:
         - name: label
           value: CIS Safeguard 13.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -4083,16 +4103,16 @@ catalog:
         - name: label
           value: CIS Safeguard 13.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -4115,16 +4135,16 @@ catalog:
         - name: label
           value: CIS Safeguard 13.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#925d3755-46b9-48e8-b8a7-47bda1fe4f09'
@@ -4152,16 +4172,16 @@ catalog:
         - name: label
           value: CIS Safeguard 13.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-013.004_stmt
@@ -4179,16 +4199,16 @@ catalog:
         - name: label
           value: CIS Safeguard 13.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -4219,16 +4239,16 @@ catalog:
         - name: label
           value: CIS Safeguard 13.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -4253,13 +4273,13 @@ catalog:
         - name: label
           value: CIS Safeguard 13.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: devices
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#d36b6d4f-27d1-4216-b0c5-6bb87e3cacc8'
@@ -4287,13 +4307,13 @@ catalog:
         - name: label
           value: CIS Safeguard 13.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -4319,13 +4339,13 @@ catalog:
         - name: label
           value: CIS Safeguard 13.9
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-001.001'
@@ -4352,13 +4372,13 @@ catalog:
         - name: label
           value: CIS Safeguard 13.10
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-013.010_stmt
@@ -4379,13 +4399,13 @@ catalog:
         - name: label
           value: CIS Safeguard 13.11
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-013.011_stmt
@@ -4432,22 +4452,22 @@ catalog:
         - name: label
           value: CIS Safeguard 14.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#64c3d97a-6549-4f2a-a99d-bb45d36ffefe'
@@ -4477,19 +4497,19 @@ catalog:
         - name: label
           value: CIS Safeguard 14.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-014.002_stmt
@@ -4507,19 +4527,19 @@ catalog:
         - name: label
           value: CIS Safeguard 14.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-014.003_stmt
@@ -4540,19 +4560,19 @@ catalog:
         - name: label
           value: CIS Safeguard 14.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-014.004_stmt
@@ -4576,19 +4596,19 @@ catalog:
         - name: label
           value: CIS Safeguard 14.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-014.005_stmt
@@ -4609,19 +4629,19 @@ catalog:
         - name: label
           value: CIS Safeguard 14.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-014.006_stmt
@@ -4639,19 +4659,19 @@ catalog:
         - name: label
           value: CIS Safeguard 14.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-014.007_stmt
@@ -4675,19 +4695,19 @@ catalog:
         - name: label
           value: CIS Safeguard 14.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-014.008_stmt
@@ -4711,16 +4731,16 @@ catalog:
         - name: label
           value: CIS Safeguard 14.9
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-014.009_stmt
@@ -4754,22 +4774,22 @@ catalog:
         - name: label
           value: CIS Safeguard 15.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-015.001_stmt
@@ -4796,19 +4816,19 @@ catalog:
         - name: label
           value: CIS Safeguard 15.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-015.002_stmt
@@ -4835,19 +4855,19 @@ catalog:
         - name: label
           value: CIS Safeguard 15.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-015.001'
@@ -4879,16 +4899,16 @@ catalog:
         - name: label
           value: CIS Safeguard 15.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-015.001'
@@ -4923,16 +4943,16 @@ catalog:
         - name: label
           value: CIS Safeguard 15.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-015.005_stmt
@@ -4959,13 +4979,13 @@ catalog:
         - name: label
           value: CIS Safeguard 15.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-015.001'
@@ -4991,13 +5011,13 @@ catalog:
         - name: label
           value: CIS Safeguard 15.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: data
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-015.001'
@@ -5042,19 +5062,19 @@ catalog:
         - name: label
           value: CIS Safeguard 16.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-016.001_stmt
@@ -5081,16 +5101,16 @@ catalog:
         - name: label
           value: CIS Safeguard 16.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-016.002_stmt
@@ -5123,16 +5143,16 @@ catalog:
         - name: label
           value: CIS Safeguard 16.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-016.002'
@@ -5153,16 +5173,16 @@ catalog:
         - name: label
           value: CIS Safeguard 16.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: identify
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -5192,16 +5212,16 @@ catalog:
         - name: label
           value: CIS Safeguard 16.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-016.004'
@@ -5231,19 +5251,19 @@ catalog:
         - name: label
           value: CIS Safeguard 16.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-016.002'
@@ -5276,16 +5296,16 @@ catalog:
         - name: label
           value: CIS Safeguard 16.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-004.001'
@@ -5317,16 +5337,16 @@ catalog:
         - name: label
           value: CIS Safeguard 16.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         parts:
         - id: cisc-016.008_stmt
@@ -5344,19 +5364,19 @@ catalog:
         - name: label
           value: CIS Safeguard 16.9
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-016.009_stmt
@@ -5386,16 +5406,16 @@ catalog:
         - name: label
           value: CIS Safeguard 16.10
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-016.001'
@@ -5425,16 +5445,16 @@ catalog:
         - name: label
           value: CIS Safeguard 16.11
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -5464,13 +5484,13 @@ catalog:
         - name: label
           value: CIS Safeguard 16.12
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -5491,13 +5511,13 @@ catalog:
         - name: label
           value: CIS Safeguard 16.13
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -5524,13 +5544,13 @@ catalog:
         - name: label
           value: CIS Safeguard 16.14
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: software
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-002.001'
@@ -5567,22 +5587,22 @@ catalog:
         - name: label
           value: CIS Safeguard 17.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: respond
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-017.001_stmt
@@ -5612,22 +5632,22 @@ catalog:
         - name: label
           value: CIS Safeguard 17.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-017.002_stmt
@@ -5654,22 +5674,22 @@ catalog:
         - name: label
           value: CIS Safeguard 17.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "1"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-017.003_stmt
@@ -5699,19 +5719,19 @@ catalog:
         - name: label
           value: CIS Safeguard 17.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         parts:
         - id: cisc-017.004_stmt
@@ -5738,19 +5758,19 @@ catalog:
         - name: label
           value: CIS Safeguard 17.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: respond
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#b84ff188-2db5-40d8-a3ba-59202e68c543'
@@ -5779,19 +5799,19 @@ catalog:
         - name: label
           value: CIS Safeguard 17.6
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: respond
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-017.004'
@@ -5824,19 +5844,19 @@ catalog:
         - name: label
           value: CIS Safeguard 17.7
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: recover
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-017.004'
@@ -5866,16 +5886,16 @@ catalog:
         - name: label
           value: CIS Safeguard 17.8
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: users
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: recover
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-017.004'
@@ -5899,16 +5919,16 @@ catalog:
         - name: label
           value: CIS Safeguard 17.9
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: recover
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-017.004'
@@ -5953,16 +5973,16 @@ catalog:
         - name: label
           value: CIS Safeguard 18.1
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: documentation
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: govern
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#c11ffac4-21c8-43fe-ba41-2813969bf9ea'
@@ -5986,19 +6006,19 @@ catalog:
         - name: label
           value: CIS Safeguard 18.2
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-018.001'
@@ -6034,16 +6054,16 @@ catalog:
         - name: label
           value: CIS Safeguard 18.3
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "2"
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-018.002'
@@ -6070,13 +6090,13 @@ catalog:
         - name: label
           value: CIS Safeguard 18.4
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: protect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         links:
         - href: '#cisc-018.001'
@@ -6103,16 +6123,16 @@ catalog:
         - name: label
           value: CIS Safeguard 18.5
         - name: asset-class
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: network
         - name: security-function
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: detect
         - name: implementation-group
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: "3"
         - name: frequency
-          ns: https://cisecurity.org/ns/oscal
+          ns: http://cisecurity.org/ns/oscal
           value: annually
         links:
         - href: '#cisc-018.001'
