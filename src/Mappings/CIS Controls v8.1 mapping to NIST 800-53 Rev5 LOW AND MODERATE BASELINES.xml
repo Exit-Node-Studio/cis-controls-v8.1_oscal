@@ -1,0 +1,2025 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapping-collection
+            xmlns="http://csrc.nist.gov/ns/oscal/1.0"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:schemaLocation="http://csrc.nist.gov/ns/oscal/1.0 ../../../xml/schema/oscal_complete_schema.xsd"
+            uuid="1c02b862-65b8-4019-b6f6-2cc32dba7c9c">
+            
+            <metadata>
+                <title>CIS Controls v8.1 Mapping Document to NIST SP 800-53 Rev5</title>
+                <last-modified>2026-05-11T12:00:00-04:00</last-modified>
+                <version>0.0.1</version>
+                <oscal-version>1.1.3</oscal-version>
+            </metadata>
+            
+            <mapping uuid="9c59f165-81d6-430c-a2fe-da8e096c2563">
+                <source-resource href="#e95fb23c-57d2-495f-8ab5-2c6b3152bcee"/>
+                <target-resource href="#ea7c7688-79c5-463b-a91b-0650f2d98623"/>
+            </mapping>
+            
+            <back-matter>
+                <resource uuid="e95fb23c-57d2-495f-8ab5-2c6b3152bcee">
+                    <title>CIS Controls v8.1</title>
+                    <rlink href="https://bitbucket.org/cis-it-workspace/cis-controls-v8.1_oscal/src/main/src/catalogs/xml/cis-controls-v8.1_catalog.xml"/>
+                </resource>
+                
+                <resource uuid="ea7c7688-79c5-463b-a91b-0650f2d98623">
+                    <title>NIST SP 800-53 Rev. 5</title>
+                    <rlink href="https://github.com/usnistgov/oscal-content/blob/v1.4.0/src/nist.gov/SP800-53/rev5/xml/NIST_SP-800-53_rev5_catalog.xml"/>
+                </resource>
+            </back-matter>
+                  
+
+
+<!--Safeguard 1.1 -->
+        <map uuid="cfc8921b-ecc9-4a31-819f-ff3227f66581">
+            <source type="assessment-objective" id-ref="#cisc-001.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8_obj.a.1"/>
+        </map>
+        
+        <map uuid="06b71861-5cea-4484-b114-9ed27d4532c3">
+            <source type="assessment-objective" id-ref="#cisc-001.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8_obj.a.2"/>
+        </map>
+        
+        <map uuid="c73f8e26-0e27-4c01-9df2-193df3d35f86">
+            <source type="assessment-objective" id-ref="#cisc-001.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8.1_obj-1"/>
+        </map>
+        
+        <map uuid="f7577f88-0a8c-41ca-8b2b-b7330fdae234">
+            <source type="assessment-objective" id-ref="#cisc-001.001_obj-004"/>
+            <target type="assessment-objective" id-ref="#pm-5_obj-2"/>
+        </map>
+<!--Safeguard 1.2 -->        
+        <map uuid="5d3c9c67-5543-4363-b723-64474278a864">
+            <source type="assessment-objective" id-ref="#cisc-001.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-8.3_obj.b-1"/>
+        </map>
+<!--Safeguard 1.3 -->      
+        <map uuid="e31af1b9-3e60-4478-9c97-766e1536c9c3">
+            <source type="assessment-objective" id-ref="#cisc-001.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8.3_obj.a-1"/>
+        </map>
+        
+        <map uuid="6a5fcd2e-b99c-483f-a2fc-b6cf189f54d2">
+            <source type="assessment-objective" id-ref="#cisc-001.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-1"/>
+        </map>
+        
+        <map uuid="809b4378-cd03-4acb-a20b-90674f7b0253">
+            <source type="assessment-objective" id-ref="#cisc-001.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-2"/>
+        </map>
+        
+        <map uuid="3747e9b3-4321-4714-8908-33a8fc2983fa">
+            <source type="assessment-objective" id-ref="#cisc-001.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-3"/>
+        </map>
+<!--Safeguard 1.4 -->     
+        <map uuid="8a27f82c-86d3-49d3-acbb-f29913a695be">
+            <source type="assessment-objective" id-ref="#cisc-001.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8.3_obj.a-1"/>
+        </map>
+<!--Safeguard 1.5 -->
+        <map uuid="cc05cc85-d971-48f2-a68d-4f832a7ec34e">
+            <source type="assessment-objective" id-ref="#cisc-001.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8.3_obj.a-1"/>
+        </map>
+        
+        <map uuid="09594efe-7fdf-4eb5-b897-8fd361c59576">
+            <source type="assessment-objective" id-ref="#cisc-001.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-1"/>
+        </map>
+        
+        <map uuid="682915c6-6b76-4afd-8ac3-53d6320ff5e3">
+            <source type="assessment-objective" id-ref="#cisc-001.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-2"/>
+        </map>
+        
+        <map uuid="b0df0c62-8adc-4ba8-bc9f-dc921d6d561a">
+            <source type="assessment-objective" id-ref="#cisc-001.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-3"/>
+        </map>
+<!--Safeguard 2.1 -->         
+        <map uuid="1713f255-1fff-46e6-95fa-2d87b4dcdfdf">
+            <source type="assessment-objective" id-ref="#cisc-002.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8_obj.a.2"/>
+        </map>
+        
+        <map uuid="19b8cb50-c5c0-4303-8f5d-35429045cf81">
+            <source type="assessment-objective" id-ref="#cisc-002.001_obj-003"/>
+            <target type="assessment-objective" id-ref="#cm-7.1_obj.a"/>
+        </map>
+        
+        <map uuid="bccfedfa-6154-4f3e-830d-a878afbd6087">
+            <source type="assessment-objective" id-ref="#cisc-002.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#ma-3_obj.a-1"/>
+        </map>
+        
+        <map uuid="3c6fc898-b609-4dc2-8ec5-0af1b9db8786">
+            <source type="assessment-objective" id-ref="#cisc-002.001_obj-003"/>
+            <target type="assessment-objective" id-ref="#ma-3_obj.b"/>
+        </map>
+<!--Safeguard 2.2 -->       
+        <map uuid="a8d562d5-8069-464d-ac53-7ba5078d156a">
+            <source type="assessment-objective" id-ref="#cisc-002.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-22_obj.a"/>
+        </map>
+<!--Safeguard 2.3 -->        
+        <map uuid="247eca6f-7555-4523-9fd6-0e6ccd93da0d">
+            <source type="assessment-objective" id-ref="#cisc-002.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7.2_obj"/>
+        </map>
+        
+        <map uuid="ce3e4d06-7ff5-4c5c-aca0-8aa7a270db15">
+            <source type="assessment-objective" id-ref="#cisc-002.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8.3_obj.b-2"/>
+        </map>
+        
+        <map uuid="2ad7eefb-5c82-408d-94d0-d600f79c3956">
+            <source type="assessment-objective" id-ref="#cisc-002.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-10_obj.c"/>
+        </map>
+        
+        <map uuid="bb7cb932-83ca-4811-b61d-6e0cfe0a801c">
+            <source type="assessment-objective" id-ref="#cisc-002.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-11_obj.c"/>
+        </map>
+<!--Safeguard 2.4 -->        
+        <map uuid="ff8250e7-3dd0-4fb6-bdae-080a67def9e4">
+            <source type="assessment-objective" id-ref="#cisc-002.004_obj"/>
+            <target type="assessment-objective" id-ref="#cm-8.3_obj.a-2"/>
+        </map>
+<!--Safeguard 2.5 -->        
+        <map uuid="60ee9b53-9b65-4d05-9fda-652b8384d53a">
+            <source type="assessment-objective" id-ref="#cisc-002.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7.5_obj.b"/>
+        </map>
+        
+        <map uuid="3880798f-c530-4f56-814a-a14bc3a6fd64">
+            <source type="assessment-objective" id-ref="#cisc-002.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-7.5_obj.c"/>
+        </map>
+        
+        <map uuid="b8a6e15c-0f6d-405f-9de2-f5fe076da640">
+            <source type="assessment-objective" id-ref="#cisc-002.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-10_obj.b"/>
+        </map>
+<!--Safeguard 2.6 -->        
+        <map uuid="3eaae0fe-70a7-4744-a0e7-63c487447f8c">
+            <source type="assessment-objective" id-ref="#cisc-002.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.b-4"/>
+        </map>
+        
+        <map uuid="6144a8bd-a0a5-4895-9816-2b3b868c29ea">
+            <source type="assessment-objective" id-ref="#cisc-002.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.b-5"/>
+        </map>
+        
+        <map uuid="9490b189-93f5-4466-816d-7dff226ea494">
+            <source type="assessment-objective" id-ref="#cisc-002.006_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-7.1_obj.a"/>
+        </map>
+        
+        <map uuid="39a61c8a-9fda-4a72-ac6a-70feb736883b">
+            <source type="assessment-objective" id-ref="#cisc-002.006_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-7.1_obj.a"/>
+        </map>
+<!--Safeguard 2.7 -->       
+        <map uuid="8fc4a7ac-5dbb-43fc-aa86-2921a92becdb">
+            <source type="assessment-objective" id-ref="#cisc-002.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.b-4"/>
+        </map>
+        
+        <map uuid="7675696f-5f2f-4feb-9a68-da520b2a9d98">
+            <source type="assessment-objective" id-ref="#cisc-002.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.b-5"/>
+        </map>
+ 
+        <map uuid="f039ca0e-d0ce-419d-b0d3-90f7306b25d0">
+            <source type="assessment-objective" id-ref="#cisc-002.007_obj-003"/>
+            <target type="assessment-objective" id-ref="#cm-7.1_obj.a"/>
+        </map>
+        
+        <map uuid="09c66305-7c6a-4eae-bf4b-eed2d205ddb6">
+            <source type="assessment-objective" id-ref="#cisc-002.007_obj-003"/>
+            <target type="assessment-objective" id-ref="#cm-7.1_obj.a"/>
+        </map>
+<!--Safeguard 3.1 -->         
+        <map uuid="7efd0a14-a3cf-4cfd-869f-bef261e8507f">
+            <source type="assessment-objective" id-ref="#cisc-003.001_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-11_obj"/>
+        </map>
+        
+        <map uuid="2ef675ce-0079-4105-968a-2d4ca8700473">
+            <source type="assessment-objective" id-ref="#cisc-003.001_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-12_obj.a-1"/>
+        </map>
+        
+        <map uuid="ff0d753f-6dad-4de8-903d-d085626a3142">
+            <source type="assessment-objective" id-ref="#cisc-003.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-12_obj-1"/>
+        </map>
+<!--Safeguard 3.2 -->        
+        <map uuid="31ba9530-b8b0-448e-95d4-8df36ce3920d">
+            <source type="assessment-objective" id-ref="#cisc-003.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-12_obj.a-1"/>
+        </map>
+        
+        <map uuid="f163faad-7317-4c4e-ba82-79233eb314b4">
+            <source type="assessment-objective" id-ref="#cisc-003.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-5.1_obj-1"/>
+        </map>
+        
+        <map uuid="4d5c6d39-cc69-4032-adfb-8c3766591acf">
+            <source type="assessment-objective" id-ref="#cisc-003.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-5.1_obj-2"/>
+        </map>
+        
+        <map uuid="24986314-0974-49f6-9550-1466512059e2">
+            <source type="assessment-objective" id-ref="#cisc-003.002_obj-003"/>
+            <target type="assessment-objective" id-ref="#pm-5.1_obj-3"/>
+        </map>
+        
+        <map uuid="3bc45c7a-8618-426b-a6aa-bac62383b0f0">
+            <source type="assessment-objective" id-ref="#isc-003.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-2_obj.a"/>
+        </map>
+<!--Safeguard 3.3 -->        
+        <map uuid="6c31f399-072e-4e63-aafb-31d32387ab10">
+            <source type="assessment-objective" id-ref="#cisc-003.003_obj-002"/>
+            <target type="assessment-objective" id-ref="#ac-3_obj"/>
+        </map>
+        
+        <map uuid="2ff7fad6-7da2-4e11-afc3-2c2420ca6129">
+            <source type="assessment-objective" id-ref="#cisc-003.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-5_obj.a"/>
+        </map>
+        
+        <map uuid="4f3afc44-591f-4c0b-b353-42c27cf27b21">
+            <source type="assessment-objective" id-ref="#cisc-003.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-6_obj"/>
+        </map>
+        
+        <map uuid="dc3b424a-0540-4aac-9e4e-c5a955b6577a">
+            <source type="assessment-objective" id-ref="#cisc-003.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#mp-2_obj-1"/>
+        </map>
+<!--Safeguard 3.4 -->       
+        <map uuid="d65dbad6-8733-4bb6-b243-990a5ef222e7">
+            <source type="assessment-objective" id-ref="#cisc-003.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-11_obj"/>
+        </map>
+        
+        <map uuid="b83c472b-4284-40fe-9c98-ac74d440403d">
+            <source type="assessment-objective" id-ref="#cisc-003.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-12_obj-2"/>
+        </map>
+<!--Safeguard 3.5 -->         
+        <map uuid="cde8893e-ca12-46e4-a622-b91f35e89a71">
+            <source type="assessment-objective" id-ref="#cisc-003.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#mp-6_obj.b"/>
+        </map>
+        
+        <map uuid="d7f61859-a365-4dce-a279-9f9161deb928">
+            <source type="assessment-objective" id-ref="#cisc-003.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#sr-12_obj"/>
+        </map>
+<!--Safeguard 3.6 -->        
+        <map uuid="d7f61859-a365-4dce-a279-9f9161deb928">
+            <source type="assessment-objective" id-ref="#cisc-003.006_obj"/>
+            <target type="assessment-objective" id-ref="#sc-28_obj"/>
+        </map>
+<!--Safeguard 3.7 -->       
+        <map uuid="0a447e86-c36f-4403-8e37-18c742f54606">
+            <source type="assessment-objective" id-ref="#cisc-003.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-2_obj.a"/>
+        </map>
+<!--Safeguard 3.8 -->        
+        <map uuid="d373d975-c67b-470b-8dff-7a7e1f83bc63">
+            <source type="assessment-objective" id-ref="#cisc-003.008_obj-002"/>
+            <target type="assessment-objective" id-ref="#ac-4_obj"/>
+        </map>
+        
+        <map uuid="ef606bb8-e0e0-4b62-82ad-2c4eb6cbb6c7">
+            <source type="assessment-objective" id-ref="#cisc-003.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-12_obj.a-1"/>
+        </map>
+        
+        <map uuid="9930049f-0626-42d1-bc1e-2d222119aecc">
+            <source type="assessment-objective" id-ref="#cisc-003.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-12_obj.a-2"/>
+        </map>
+<!--Safeguard 3.9 -->         
+        <map uuid="bd698bab-242e-4a8d-a74e-c78b0dd6cf94">
+            <source type="assessment-objective" id-ref="#cisc-003.009_obj"/>
+            <target type="assessment-objective" id-ref="#mp-5_obj.a-1"/>
+        </map>
+      
+        <map uuid="5a252faf-ecd8-4396-8f78-deabf345ddc1">
+            <source type="assessment-objective" id-ref="#cisc-003.009_obj"/>
+            <target type="assessment-objective" id-ref="#mp-7_obj.a"/>
+        </map>
+<!--Safeguard 3.10 -->         
+        <map uuid="05507596-10fa-46d6-8041-434f9f220d1c">
+            <source type="assessment-objective" id-ref="#cisc-003.010_obj"/>
+            <target type="assessment-objective" id-ref="#ac-17.2_obj"/>
+        </map>
+        
+        <map uuid="97f5fdac-2ece-459d-abaa-c06ddc564392">
+            <source type="assessment-objective" id-ref="#cisc-003.010_obj"/>
+            <target type="assessment-objective" id-ref="#ia-5_obj.g"/>
+        </map>
+        
+        <map uuid="8b859a23-a948-4d85-b891-75f389b723c9">
+            <source type="assessment-objective" id-ref="#cisc-003.010_obj"/>
+            <target type="assessment-objective" id-ref="#ia-5.1_obj.c"/>
+        </map>
+        
+        <map uuid="90d41915-b543-4a33-95d0-d55933282136">
+            <source type="assessment-objective" id-ref="#cisc-003.010_obj"/>
+            <target type="assessment-objective" id-ref="#sc-8_obj"/>
+        </map>
+        
+        <map uuid="3e27aebd-e9b9-45e0-a698-8c90c8913175">
+            <source type="assessment-objective" id-ref="#cisc-003.010_obj"/>
+            <target type="assessment-objective" id-ref="#sc-8.1_obj"/>
+        </map>
+<!--Safeguard 3.11 -->       
+        <map uuid="3748410a-15c3-483e-9e89-48dc46b20048">
+            <source type="assessment-objective" id-ref="#cisc-003.011_obj"/>
+            <target type="assessment-objective" id-ref="#ia-5_obj.g"/>
+        </map>
+        
+        <map uuid="330da7ec-033e-4477-a641-083eafc67c59">
+            <source type="assessment-objective" id-ref="#cisc-003.011_obj"/>
+            <target type="assessment-objective" id-ref="#sc-28_obj"/>
+        </map>
+        
+        <map uuid="9beb6e1a-3956-493c-8a74-f5d68778fbc1">
+            <source type="assessment-objective" id-ref="#cisc-003.011_obj"/>
+            <target type="assessment-objective" id-ref="#sc-28_obj"/>
+        </map>
+        
+        <map uuid="089224a1-6211-4fdc-b720-468457160b90">
+            <source type="assessment-objective" id-ref="#cisc-003.011_obj"/>
+            <target type="assessment-objective" id-ref="#sc-28.1_obj-2"/>
+        </map>
+<!--Safeguard 3.12 Unmapped -->
+<!--Safeguard 3.13 -->
+        <map uuid="1817109e-25a4-499b-9674-d545a9e8817e">
+            <source type="assessment-objective" id-ref="#cisc-003.013_obj-001"/>
+            <target type="assessment-objective" id-ref="#ca-7_obj.d"/>
+        </map>
+        
+        <map uuid="3da29843-e9ba-4fae-91c9-223c21389020">
+            <source type="assessment-objective" id-ref="#cisc-003.013_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-12_obj.a-1"/>
+        </map>
+        
+        <map uuid="e17f9245-3ac6-4c90-8b67-f6d80efb0918">
+            <source type="assessment-objective" id-ref="#cisc-003.013_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-12.1_obj"/>
+        </map>
+        
+        <map uuid="43cd768a-0b99-46b7-a1fc-c01d2faad8ba">
+            <source type="assessment-objective" id-ref="#cisc-003.013_obj-002"/>
+            <target type="assessment-objective" id-ref="#sc-4_obj-1"/>
+        </map>
+<!--Safeguard 3.14 -->        
+        <map uuid="5fe8e30c-150e-45f8-b697-53f89f7549b5">
+            <source type="assessment-objective" id-ref="#cisc-003.014_obj"/>
+            <target type="assessment-objective" id-ref="#ac-6.9_obj"/>
+        </map>
+        
+        <map uuid="58dc86c9-1c2c-4fed-a98a-dbaed9707929">
+            <source type="assessment-objective" id-ref="#cisc-003.014_obj"/>
+            <target type="assessment-objective" id-ref="#au-2_obj.c-1"/>
+        </map>
+        
+        <map uuid="4f815a33-0e58-483a-8fe4-27190e73af93">
+            <source type="assessment-objective" id-ref="#cisc-003.014_obj"/>
+            <target type="assessment-objective" id-ref="#au-12_obj.c"/>
+        </map>
+<!--Safeguard 4.1 -->        
+        <map uuid="c522c3a5-57ad-4031-8bb9-d3b36290c93a">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-1_obj.a-3"/>
+        </map>
+        
+        <map uuid="61838d32-b003-47e9-9699-1760fe2c0000">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-2_obj.a-1"/>
+        </map>
+        
+        <map uuid="34252ccb-91b6-4757-9f67-6542731d6a12">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-2_obj.a-2"/>
+        </map>
+        
+        <map uuid="5ff0a01d-48b5-4a7e-b88a-1d2047b32614">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-6_obj.a"/>
+        </map>
+        
+        <map uuid="d14278a9-454f-4da8-8262-f7115d56d58b">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-6_obj.b"/>
+        </map>
+        
+        <map uuid="27eadb35-a4b5-490c-8f73-9c647668bce1">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.a"/>
+        </map>
+        
+        <map uuid="6794c2a6-28ae-48e1-862a-70af3791c41e">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-7.1_obj.a"/>
+        </map>
+        
+        <map uuid="fafe3bf5-6e45-44a9-8c4c-affca22bc191">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-9_obj-1"/>
+        </map>
+        
+        <map uuid="4d5dd6d8-f2d2-45c6-af3e-6278fb2689cd">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-9_obj-2"/>
+        </map>
+        
+        <map uuid="e5a10eab-88ed-41d3-ab53-a1bb51309c9b">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-3_obj.a-1"/>
+        </map>
+        
+        <map uuid="fea779f9-d9b6-4e91-9089-2a0507acb699">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-8_obj-1"/>
+        </map>
+        
+        <map uuid="09a53dae-c122-45f8-9ab4-d170593cbc82">
+            <source type="assessment-objective" id-ref="#cisc-004.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-10_obj.a"/>
+        </map>
+<!--Safeguard 4.2 -->        
+        <map uuid="c98bdad4-b565-49e0-bd6f-3280f8a473de">
+            <source type="assessment-objective" id-ref="#cisc-004.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-18_obj.a-1"/>
+        </map>
+        
+        <map uuid="81a7b4d3-276f-4f58-a715-9b15b4457491">
+            <source type="assessment-objective" id-ref="#cisc-004.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-18.1_obj-1"/>
+        </map>
+        
+        <map uuid="4e62ccc6-c523-4c04-97bc-9eadb1f873cb">
+            <source type="assessment-objective" id-ref="#cisc-004.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-18.3_obj"/>
+        </map>
+        
+        <map uuid="2e8b460c-d6a5-4dd1-9ee9-36bbd7cd949f">
+            <source type="assessment-objective" id-ref="#cisc-004.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-2_obj.a-1"/>
+        </map>
+        
+        <map uuid="9dbb06e9-9d3d-4c93-b045-a28757b44450">
+            <source type="assessment-objective" id-ref="#cisc-004.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-6_obj.a"/>
+        </map>
+        
+        <map uuid="9503da24-7524-4682-b825-9c25feec6c35">
+            <source type="assessment-objective" id-ref="#cisc-004.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.a"/>
+        </map>
+        
+        <map uuid="dedabae8-210b-4d71-a389-1c983dbf6684">
+            <source type="assessment-objective" id-ref="#cisc-004.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-7.1_obj.a"/>
+        </map>
+        
+        <map uuid="329f4c45-7265-432c-b6c4-fb6b1f7eabfd">
+            <source type="assessment-objective" id-ref="#cisc-004.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-9_obj-1"/>
+        </map>
+<!--Safeguard 4.3 -->        
+        <map uuid="b5d87a1a-586f-482a-8fe5-621939d02bc1">
+            <source type="assessment-objective" id-ref="#cisc-004.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2.5_obj"/>
+        </map>
+        
+        <map uuid="7b71eb0c-0680-49af-9973-a17e6d1bc1bd">
+            <source type="assessment-objective" id-ref="#cisc-004.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-11_obj.a"/>
+        </map>
+        
+        <map uuid="db64ebc7-a4e4-43c7-a1d8-b55621ed0877">
+            <source type="assessment-objective" id-ref="#cisc-004.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-11.1_obj"/>
+        </map>
+        
+        <map uuid="73e288bc-93c1-4428-aeab-b808b0377764">
+            <source type="assessment-objective" id-ref="#cisc-004.003_obj-002"/>
+            <target type="assessment-objective" id-ref="#ac-12_obj"/>
+        </map>
+        
+        <map uuid="600c0f4d-5392-40ca-8f98-ffe021ee878d">
+            <source type="assessment-objective" id-ref="#cisc-004.003_obj-003"/>
+            <target type="assessment-objective" id-ref="#ac-12_obj"/>
+        </map>
+<!--Safeguard 4.4 -->         
+        <map uuid="250d6e44-7916-4fa0-930b-44dd172e4957">
+            <source type="assessment-objective" id-ref="#cisc-004.004_obj"/>
+            <target type="assessment-objective" id-ref="#ca-9_smt.b"/>
+        </map>
+        
+        <map uuid="4f2be488-c5a4-4bc7-9f5f-c41d816ee843">
+            <source type="assessment-objective" id-ref="#cisc-004.004_obj"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.a-2"/>
+        </map>
+        
+        <map uuid="f4df3cd0-33a8-4955-853b-030cd3cacf79">
+            <source type="assessment-objective" id-ref="#cisc-004.004_obj"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.a-4"/>
+        </map>
+        
+        <map uuid="f190fb81-a693-4eb1-9c4a-0cc6b1475f41">
+            <source type="assessment-objective" id-ref="#cisc-004.004_obj"/>
+            <target type="assessment-objective" id-ref="#sc-7.5_obj-1"/>
+        </map>
+        
+        <map uuid="af9486ec-677e-4273-907b-d8baf0f99a36">
+            <source type="assessment-objective" id-ref="#cisc-004.004_obj"/>
+            <target type="assessment-objective" id-ref="#sc-7.5_obj-2"/>
+        </map>
+<!--Safeguard 4.5 -->       
+        <map uuid="f7fde58a-4d92-4d62-8bf7-7fb689928ebe">
+            <source type="assessment-objective" id-ref="#cisc-004.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.a-1"/>
+        </map>
+        
+        <map uuid="19c81e28-0b0c-4de7-b4a6-77423ec6db06">
+            <source type="assessment-objective" id-ref="#cisc-004.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.a-2"/>
+        </map>
+        
+        <map uuid="19c81e28-0b0c-4de7-b4a6-77423ec6db06">
+            <source type="assessment-objective" id-ref="#cisc-004.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#sc-7.5_obj-1"/>
+        </map>
+        
+        <map uuid="857a6c15-2a8b-4332-86fa-031c91f64b11">
+            <source type="assessment-objective" id-ref="#cisc-004.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#sc-7.5_obj-2"/>
+        </map>
+<!--Safeguard 4.6 -->
+        <map uuid="ed723b20-432b-4758-a1a0-3eaa6912319e">
+            <source type="assessment-objective" id-ref="#cisc-004.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#ma-4_obj.b-1"/>
+        </map>
+<!--Safeguard 4.7 -->        
+        <map uuid="9b3c99bf-8481-45aa-b648-2591216f1b55">
+            <source type="assessment-objective" id-ref="#cisc-004.007_obj"/>
+            <target type="assessment-objective" id-ref="#ia-5_obj.e"/>
+        </map>
+<!--Safeguard 4.8 -->        
+        <map uuid="531a6b7c-fd66-4c9b-8e36-aa8351bd1428">
+            <source type="assessment-objective" id-ref="#cisc-004.008_obj"/>
+            <target type="assessment-objective" id-ref="#cm-6_obj.a"/>
+        </map>
+        
+        <map uuid="13e751b4-86af-4705-8d22-e5f6d82bf276">
+            <source type="assessment-objective" id-ref="#cisc-004.008_obj"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.b-5"/>
+        </map>
+<!--Safeguard 4.9 -->        
+        <map uuid="291278de-79c4-46a8-99f7-2f68b4e6779e">
+            <source type="assessment-objective" id-ref="#cisc-004.009_obj"/>
+            <target type="assessment-objective" id-ref="#sc-20_obj.a-1"/>
+        </map>
+        
+        <map uuid="69365678-d2a5-4526-97c0-47f0cd94df62">
+            <source type="assessment-objective" id-ref="#cisc-004.009_obj"/>
+            <target type="assessment-objective" id-ref="#sc-20_obj.a-2"/>
+        </map>
+        
+        <map uuid="10bd01e2-ad20-45cc-acf8-e40b5e34f85b">
+            <source type="assessment-objective" id-ref="#cisc-004.009_obj"/>
+            <target type="assessment-objective" id-ref="#sc-21_obj-2"/>
+        </map>
+        
+        <map uuid="20207aff-d175-49eb-8f74-4c74282224b1">
+            <source type="assessment-objective" id-ref="#cisc-004.009_obj"/>
+            <target type="assessment-objective" id-ref="#sc-21_obj-4"/>
+        </map>
+        
+        <map uuid="768621f6-f1b3-4884-b35c-e96dd35f5ece">
+            <source type="assessment-objective" id-ref="#cisc-004.009_obj"/>
+            <target type="assessment-objective" id-ref="#sc-22_obj-1"/>
+        </map>
+<!--Safeguard 4.10 -->       
+        <map uuid="fbea16d3-dc20-457f-809e-33b247eb5df0">
+            <source type="assessment-objective" id-ref="#cisc-004.010_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-7_obj.a"/>
+        </map>
+        
+        <map uuid="ce7e877b-1850-4e11-bf01-45b492df44ad">
+            <source type="assessment-objective" id-ref="#cisc-004.010_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-19_obj.a-1"/>
+        </map>
+<!--Safeguard 4.11 -->       
+        <map uuid="e58be400-2787-482e-96e8-d7ef41da3d0a">
+            <source type="assessment-objective" id-ref="#cisc-004.011_obj"/>
+            <target type="assessment-objective" id-ref="#ac-19_obj.a-1"/>
+        </map>
+        
+        <map uuid="fc24af15-94f4-4e24-a20f-61d5393a6dad">
+            <source type="assessment-objective" id-ref="#cisc-004.011_obj"/>
+            <target type="assessment-objective" id-ref="#ac-20_obj.a.2"/>
+        </map>
+<!--Safeguard 4.12 -->        
+        <map uuid="5e05c565-33eb-4334-86b7-ae5804655426">
+            <source type="assessment-objective" id-ref="#cisc-004.012_obj"/>
+            <target type="assessment-objective" id-ref="#ac-19.5_obj"/>
+        </map>
+      
+        <map uuid="5e05c565-33eb-4334-86b7-ae5804655426">
+            <source type="assessment-objective" id-ref="#cisc-004.012_obj"/>
+            <target type="assessment-objective" id-ref="#sc-39_obj"/>
+        </map>
+<!--Safeguard 5.1 -->    
+        <map uuid="04951274-7e9a-4754-9b55-27cebc316071">
+            <source type="assessment-objective" id-ref="#cisc-005.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.d.1"/>
+        </map>
+        
+        <map uuid="bc4de45f-d4d3-4f2f-99ff-525c9b35491a">
+            <source type="assessment-objective" id-ref="#cisc-005.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.a-1"/>
+        </map>
+        
+        <map uuid="eb6ccdb2-442b-49f7-a236-56a4abb7b468">
+            <source type="assessment-objective" id-ref="#cisc-005.001_obj-004"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.d.1"/>
+        </map>
+        
+        <map uuid="3800076a-4006-4715-ae3b-97c4738aad4c">
+            <source type="assessment-objective" id-ref="#cisc-005.001_obj-004"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.j"/>
+        </map>
+        
+        <map uuid="5ebea041-1216-4510-b308-401ecd0ad04d">
+            <source type="assessment-objective" id-ref="#cisc-005.001_obj-003"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.d.2"/>
+        </map>
+<!--Safeguard 5.2 -->        
+        <map uuid="ca2d6257-dc6d-46b1-9c44-c723b44fbc2c">
+            <source type="assessment-objective" id-ref="#cisc-005.002_obj"/>
+            <target type="assessment-objective" id-ref="#ia-5.1_obj.f"/>
+        </map>
+        
+        <map uuid="c5e0b684-3b62-4afa-97c6-634d4e633f51">
+            <source type="assessment-objective" id-ref="#cisc-005.002_obj"/>
+            <target type="assessment-objective" id-ref="#ia-5.1_obj.h"/>
+        </map>
+<!--Safeguard 5.3 -->        
+        <map uuid="b6ed403c-7558-40be-a8b4-96265b110f9b">
+            <source type="assessment-objective" id-ref="#ac-2.3_obj.d"/>
+            <target type="assessment-objective" id-ref="#cisc-005.003_obj"/>
+        </map>
+<!--Safeguard 5.4 -->        
+        <map uuid="6bdb055c-2e9d-4519-b9ef-b99f314e1420">
+            <source type="assessment-objective" id-ref="#cisc-005.004_obj-002"/>
+            <target type="assessment-objective" id-ref="#ac-6.2_obj"/>
+        </map>
+        
+        <map uuid="6bdb055c-2e9d-4519-b9ef-b99f314e1420">
+            <source type="assessment-objective" id-ref="#cisc-005.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-6.5_obj"/>
+        </map>
+<!--Safeguard 5.5 -->       
+        <map uuid="f8f6d741-57b7-489b-9d08-e60f77ad85e4">
+            <source type="assessment-objective" id-ref="#cisc-005.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.d.3-2"/>
+        </map>
+        
+        <map uuid="a1da7d77-7d85-4b7d-b42a-ab97ada42baa">
+            <source type="assessment-objective" id-ref="#isc-005.005_obj-003"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.j"/>
+        </map>
+<!--Safeguard 5.6 -->        
+        <map uuid="d0d8b9da-6904-42c1-987b-f22509760e27">
+            <source type="assessment-objective" id-ref="#cisc-005.006_obj"/>
+            <target type="assessment-objective" id-ref="#ac-2.1_obj"/>
+        </map>
+<!--Safeguard 6.1 -->        
+        <map uuid="2441858e-182a-4ba1-af2d-d0ea811274a9">
+            <source type="assessment-objective" id-ref="#cisc-006.001_obj"/>
+            <target type="assessment-objective" id-ref="#ia-4_obj.c"/>
+        </map>
+        
+        <map uuid="3d52c983-3f61-4916-970a-1309a3189c9e">
+            <source type="assessment-objective" id-ref="#cisc-006.001_obj"/>
+            <target type="assessment-objective" id-ref="#ia-5_obj.d"/>
+        </map>
+        
+        <map uuid="31f76845-fb53-45ae-8ca9-4033bb4f9758">
+            <source type="assessment-objective" id-ref="#cisc-006.001_obj"/>
+            <target type="assessment-objective" id-ref="#ia-5_obj.i"/>
+        </map>
+        
+        <map uuid="7c2f93dc-91fa-451a-8411-cba4cda41fe3">
+            <source type="assessment-objective" id-ref="#cisc-006.001_obj"/>
+            <target type="assessment-objective" id-ref="#ac-1_obj.a-3"/>
+        </map>
+        
+        <map uuid="7ad49b6a-07ec-4881-a97f-0e6e24083133">
+            <source type="assessment-objective" id-ref="#cisc-006.001_obj"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.f-1"/>
+        </map>
+        
+        <map uuid="bb152a13-dda5-4cb6-ac14-d444fc4f403a">
+            <source type="assessment-objective" id-ref="#cisc-006.001_obj"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.l-2"/>
+        </map>
+        
+        <map uuid="bb152a13-dda5-4cb6-ac14-d444fc4f403a">
+            <source type="assessment-objective" id-ref="#cisc-006.001_obj"/>
+            <target type="assessment-objective" id-ref="#ac-2.1_obj"/>
+        </map>
+<!--Safeguard 6.2 -->        
+        <map uuid="bb152a13-dda5-4cb6-ac14-d444fc4f403a">
+            <source type="assessment-objective" id-ref="#cisc-006.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-1_obj.a-3"/>
+        </map>
+        
+        <map uuid="fde2716f-a395-49b6-bbfe-3d5bbfaf3522">
+            <source type="assessment-objective" id-ref="#cisc-006.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.f-1"/>
+        </map>
+        
+        <map uuid="4fa69abd-7d72-4a90-980b-8865fddfaf6b">
+            <source type="assessment-objective" id-ref="#cisc-006.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.l-2"/>
+        </map>
+        
+        <map uuid="57687c34-0837-4eef-b66a-22474d8f69ae">
+            <source type="assessment-objective" id-ref="#cisc-006.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2.1_obj"/>
+        </map>
+<!--Safeguard 6.3 -->        
+        <map uuid="5031633c-c079-4a39-aaad-948e740d07df">
+            <source type="assessment-objective" id-ref="#cisc-006.003_obj"/>
+            <target type="assessment-objective" id-ref="#ia-2.1_obj"/>
+        </map>
+        
+        <map uuid="468c5324-1069-4775-b983-b4b76f6147b0">
+            <source type="assessment-objective" id-ref="#cisc-006.003_obj"/>
+            <target type="assessment-objective" id-ref="#ia-2.2_obj"/>
+        </map>
+<!--Safeguard 6.4 -->        
+        <map uuid="2096b077-f850-4263-a883-b01f3cefa8bc">
+            <source type="assessment-objective" id-ref="#cisc-006.004_obj"/>
+            <target type="assessment-objective" id-ref="#ac-19_obj.a-2"/>
+        </map>
+        
+        <map uuid="f7ca55a6-2640-4bb2-97c5-9e6c5547b3df">
+            <source type="assessment-objective" id-ref="#cisc-006.004_obj"/>
+            <target type="assessment-objective" id-ref="#ia-2.1_obj"/>
+        </map>
+        
+        <map uuid="4564a954-6801-49eb-96fa-8da05cf3bcb1">
+            <source type="assessment-objective" id-ref="#cisc-006.004_obj"/>
+            <target type="assessment-objective" id-ref="#ia-2.2_obj"/>
+        </map>
+<!--Safeguard 6.5 -->        
+        <map uuid="ce8b2657-1ae7-47d5-98ff-e186cf5c966b">
+            <source type="assessment-objective" id-ref="#cisc-006.005_obj"/>
+            <target type="assessment-objective" id-ref="#ia-2.1_obj"/>
+        </map>
+<!--Safeguard 6.6 -->     
+        <map uuid="27aecad3-b2c1-4ff1-8359-6bb039ad78d3">
+            <source type="assessment-objective" id-ref="#cisc-006.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8_obj.a.1"/>
+        </map>
+        
+        <map uuid="b84bf801-9fe7-4ea6-b420-babee078cef3">
+            <source type="assessment-objective" id-ref="#cisc-006.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#ia-8.2_obj.b-1"/>
+        </map>
+<!--Safeguard 6.7 -->        
+        <map uuid="106753ad-9720-40b1-88cc-9864d8c65fc9">
+            <source type="assessment-objective" id-ref="#cisc-006.007_obj"/>
+            <target type="assessment-objective" id-ref="#ac-2.1_obj"/>
+        </map>
+        
+        <map uuid="26142b25-790e-4053-97f5-13a087dbf1a4">
+            <source type="assessment-objective" id-ref="#cisc-006.007_obj"/>
+            <target type="assessment-objective" id-ref="#ac-3_obj"/>
+        </map>
+<!--Safeguard 6.8 -->     
+        <map uuid="7be4c344-d1cc-44f8-8955-3a8ca7b7f36d">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.d.2"/>
+        </map>
+        
+        <map uuid="3b9afa4f-9701-488e-8d7e-e7661be35c3d">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.d.3-2"/>
+        </map>
+        
+        <map uuid="a71df8bb-4f3b-427f-a1f3-6d4b523d21ad">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-2_obj.j"/>
+        </map>
+        
+        <map uuid="25caed6c-7923-4c9b-a138-e16120d7f589">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-5_obj.b"/>
+        </map>
+        
+        <map uuid="52cea39e-2a6e-4f05-b746-9bd65fc82609">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-6_obj"/>
+        </map>
+        
+        <map uuid="24885861-9ff5-4c83-8eca-5d4be430e281">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-6.1_obj.a-1"/>
+        </map>
+        
+        <map uuid="7b7a3406-5edc-4d70-8cc0-b7f0164db573">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-002"/>
+            <target type="assessment-objective" id-ref="#ac-6.7_obj.a"/>
+        </map>
+        
+        <map uuid="59734cc6-1a36-446e-9021-dee0f4e20eaf">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-003"/>
+            <target type="assessment-objective" id-ref="#ac-6.7_obj.a"/>
+        </map>
+        
+        <map uuid="58684f06-9d19-472d-9a4d-fbb08eaf5ff1">
+            <source type="assessment-objective" id-ref="#cisc-006.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-9.4_obj"/>
+        </map>
+<!--Safeguard 7.1 -->       
+        <map uuid="58684f06-9d19-472d-9a4d-fbb08eaf5ff1">
+            <source type="assessment-objective" id-ref="#cisc-007.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.a-1"/>
+        </map>
+<!--Safeguard 7.2 -->        
+        <map uuid="7b2f551e-995c-4abf-bf1f-b7e29ed7ddc3">
+            <source type="assessment-objective" id-ref="#cisc-007.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.d"/>
+        </map>
+        
+        <map uuid="afbf3fb5-0c12-4f9b-b955-205918753ffa">
+            <source type="assessment-objective" id-ref="#cisc-007.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.c"/>
+        </map>
+<!--Safeguard 7.3 -->     
+        <map uuid="637f7e89-dbe2-40bd-ac0d-bc13d599debd">
+            <source type="assessment-objective" id-ref="#cisc-007.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.a-2"/>
+        </map>
+        
+        <map uuid="c8220a76-a4ec-46c9-a0eb-e23605f878ef">
+            <source type="assessment-objective" id-ref="#cisc-007.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.b.1"/>
+        </map>
+        
+        <map uuid="b310fd61-4967-42aa-9db5-f13821a84fc5">
+            <source type="assessment-objective" id-ref="#cisc-007.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-7_obj-3"/>
+        </map>
+        
+        <map uuid="952a76d7-1c8c-44cb-b3f9-5e9be6eed041">
+            <source type="assessment-objective" id-ref="#cisc-007.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-2_obj.c-1"/>
+        </map>
+        
+        <map uuid="17faf6d6-087c-42fc-943b-4f604fb1083f">
+            <source type="assessment-objective" id-ref="#cisc-007.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-2.2_obj"/>
+        </map>
+<!--Safeguard 7.4 -->       
+        <map uuid="d6c4cd06-a2f5-4ca0-b1a5-30edb3aeb791">
+            <source type="assessment-objective" id-ref="#cisc-007.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.b.1"/>
+        </map>
+        
+        <map uuid="8902887a-9cfb-4788-a312-94cdf2d0dbc1">
+            <source type="assessment-objective" id-ref="#cisc-007.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.d"/>
+        </map>
+        
+        <map uuid="8902887a-9cfb-4788-a312-94cdf2d0dbc1">
+            <source type="assessment-objective" id-ref="#cisc-007.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-7_obj-3"/>
+        </map>
+        
+        <map uuid="11b92004-6d55-4eea-83a6-68dbac9d930f">
+            <source type="assessment-objective" id-ref="#cisc-007.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-2_obj.c-1"/>
+        </map>
+        
+        <map uuid="8ba54643-8383-41f1-91e3-01e16fc84fb7">
+            <source type="assessment-objective" id-ref="#cisc-007.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-2.2_obj"/>
+        </map>
+        
+        <map uuid="26aca59a-3209-4ed1-b736-2e54407ef6e5">
+            <source type="assessment-objective" id-ref="#cisc-007.004_obj-002"/>
+            <target type="assessment-objective" id-ref="#si-2.2_obj"/>
+        </map>
+<!--Safeguard 7.5 -->       
+        <map uuid="26aca59a-3209-4ed1-b736-2e54407ef6e5">
+            <source type="assessment-objective" id-ref="#cisc-007.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.a-2"/>
+        </map>
+<!--Safeguard 7.6 -->       
+        <map uuid="2e0c191c-5577-4f34-937c-bec7cc20d9c4">
+            <source type="assessment-objective" id-ref="#cisc-007.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.a-2"/>
+        </map>
+<!--Safeguard 7.7 -->      
+        <map uuid="11ec77bf-85bf-40fb-9854-b154a8dc187c">
+            <source type="assessment-objective" id-ref="#cisc-007.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.d"/>
+        </map>
+        
+        <map uuid="76c7374f-3ec9-4c05-83cc-df971665d4aa">
+            <source type="assessment-objective" id-ref="#cisc-007.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5.2_obj"/>
+        </map>
+        
+        <map uuid="1d948670-6174-452a-8436-b490c9a0ec5b">
+            <source type="assessment-objective" id-ref="#cisc-007.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-7_obj-3"/>
+        </map>
+        
+        <map uuid="30bca749-6896-483e-890a-bd27223826e5">
+            <source type="assessment-objective" id-ref="#cisc-007.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-2_obj.a-3"/>
+        </map>
+<!--Safeguard 8.1 -->       
+        <map uuid="154d38de-9abe-4bdb-9907-90eb6b87b3ae">
+            <source type="assessment-objective" id-ref="#cisc-008.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-1_obj.a-3"/>
+        </map>
+        
+        <map uuid="c9402651-dbe7-41d0-8246-f1f9facb8dd6">
+            <source type="assessment-objective" id-ref="#cisc-008.001_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-1_obj.a-3"/>
+        </map>
+        
+        <map uuid="775ec0fc-6169-42d2-aecb-57f622bf9dfe">
+            <source type="assessment-objective" id-ref="#cisc-008.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-2_obj.c"/>
+        </map>
+<!--Safeguard 8.2 --> 
+        <map uuid="8982a473-b9a2-4b14-8c9a-9ab8bcfae7bc">
+            <source type="assessment-objective" id-ref="#cisc-008.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-2_obj.c"/>
+        </map>
+        
+        <map uuid="df862628-305b-4cb1-90a4-c60e00dd0724">
+            <source type="assessment-objective" id-ref="#cisc-008.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-2_obj.b"/>
+        </map>
+        
+        <map uuid="b3a498c4-c4dd-494c-aeb7-48746ee96278">
+            <source type="assessment-objective" id-ref="#cisc-008.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-7_obj.a-1"/>
+        </map>
+        
+        <map uuid="8f49049d-bd14-4a38-a6ce-5585619c7049">
+            <source type="assessment-objective" id-ref="#cisc-008.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-12_obj.a"/>
+        </map>
+<!--Safeguard 8.3 -->        
+        <map uuid="692d18a3-422d-4567-a518-f33ad046be86">
+            <source type="assessment-objective" id-ref="#cisc-008.003_obj"/>
+            <target type="assessment-objective" id-ref="#au-4_obj"/>
+        </map>
+<!--Safeguard 8.4 -->
+        <map uuid="999e08ac-71ba-4ba6-8cd2-8a8c1e049641">
+            <source type="assessment-objective" id-ref="#cisc-008.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-8_obj.b"/>
+        </map>
+<!--Safeguard 8.5 -->       
+        <map uuid="0e703ccf-d920-40b4-80ba-3cf15fd192c0">
+            <source type="assessment-objective" id-ref="#cisc-008.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-3_obj.a"/>
+        </map>
+        
+        <map uuid="36fd7d49-b002-49ff-a21a-d715c16ceb92">
+            <source type="assessment-objective" id-ref="#cisc-008.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-3_obj.b"/>
+        </map>
+        
+        <map uuid="36fd7d49-b002-49ff-a21a-d715c16ceb92">
+            <source type="assessment-objective" id-ref="#cisc-008.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-3_obj.c"/>
+        </map>
+        
+        <map uuid="fd733c87-cd29-4157-a7e0-bdffe36fc1af">
+            <source type="assessment-objective" id-ref="#cisc-008.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-3_obj.f"/>
+        </map>
+        
+        <map uuid="d1592fef-b1f5-4e82-be34-e46de77da9ae">
+            <source type="assessment-objective" id-ref="#cisc-008.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-3.1_obj"/>
+        </map>
+        
+        <map uuid="319e83cf-2830-4b8a-a331-f7fccb131e0e">
+            <source type="assessment-objective" id-ref="#cisc-008.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-7_obj.a-1"/>
+        </map>
+        
+        <map uuid="39b3cecc-c15e-4182-9402-3a802925baa1">
+            <source type="assessment-objective" id-ref="#cisc-008.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#au-12_obj.a"/>
+        </map>
+<!--Safeguard 8.6 -->       
+        <map uuid="4949cb4b-20fb-429c-9699-dc08a985889a">
+            <source type="assessment-objective" id-ref="#cisc-008.006_obj"/>
+            <target type="assessment-objective" id-ref="#au-2_obj.c-1"/>
+        </map>
+<!--Safeguard 8.7 -->     
+        <map uuid="cab4b3ee-f87e-429c-9d22-7e40d858a400">
+            <source type="assessment-objective" id-ref="#cisc-008.007_obj"/>
+            <target type="assessment-objective" id-ref="#au-2_obj.c-1"/>
+        </map>
+<!--Safeguard 8.8 -->   
+        <map uuid="ce2ba446-fe1c-4b1e-b7ae-c6949f1f0467">
+            <source type="assessment-objective" id-ref="#cisc-008.008_obj"/>
+            <target type="assessment-objective" id-ref="#au-2_obj.c-1"/>
+        </map>
+<!--Safeguard 8.9 -->       
+        <map uuid="1280ad91-f0e1-4c0b-96c2-45d26fd8551e">
+            <source type="assessment-objective" id-ref="#cisc-008.009_obj"/>
+            <target type="assessment-objective" id-ref="#au-6.3_obj"/>
+        </map>
+<!--Safeguard 8.10 -->     
+        <map uuid="17b6ad37-92bc-4a1b-8ee7-4f2a26e0c763">
+            <source type="assessment-objective" id-ref="#cisc-008.010_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-11_obj"/>
+        </map>
+<!--Safeguard 8.11 -->      
+        <map uuid="3cc38579-41ee-44ba-ad02-70dbbceb3618">
+            <source type="assessment-objective" id-ref="#cisc-008.011_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-6_obj.a"/>
+        </map>
+        
+        <map uuid="cb55cfa2-be88-494e-8529-1740e273f713">
+            <source type="assessment-objective" id-ref="#cisc-008.011_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-6.1_obj"/>
+        </map>
+        
+        <map uuid="df1d4da0-520c-4cba-8af6-44dcc29f0c74">
+            <source type="assessment-objective" id-ref="#cisc-008.011_obj-001"/>
+            <target type="assessment-objective" id-ref="#au-7.1_obj-2"/>
+        </map>
+<!--Safeguard 8.12 -->     
+        <map uuid="825625ef-1e7e-40b3-a795-a89458c5b7a9">
+            <source type="assessment-objective" id-ref="#cisc-008.012_obj"/>
+            <target type="assessment-objective" id-ref="#au-2_obj.c"/>
+        </map>
+<!--Safeguard 9.1 --> 
+        <map uuid="711528cb-d9c1-44f4-90d7-ea14f77e1a92">
+            <source type="assessment-objective" id-ref="#cisc-009.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-10_obj.a"/>
+        </map>
+       
+        <map uuid="17f532bb-273c-41f7-9bcd-3b58292cad8f">
+            <source type="assessment-objective" id-ref="#cisc-009.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#sc-18_obj.a-1"/>
+        </map>
+<!--Safeguard 9.2 -->     
+        <map uuid="948b5778-dfcc-482b-9d93-f9760ed23ee5">
+            <source type="assessment-objective" id-ref="#cisc-009.002_obj"/>
+            <target type="assessment-objective" id-ref="#si-8_obj.a-1"/>
+        </map>
+<!--Safeguard 9.3 -->       
+        <map uuid="61a219fb-a199-4476-b2bb-83444cbc1195">
+            <source type="assessment-objective" id-ref="#cisc-009.003_obj-002"/>
+            <target type="assessment-objective" id-ref="#sc-7.3_obj"/>
+        </map>
+        
+        <map uuid="357913f2-5002-48a3-ab2d-f85ecf7eaec8">
+            <source type="assessment-objective" id-ref="#cisc-009.003_obj-002"/>
+            <target type="assessment-objective" id-ref="#sc-7.4_obj.a"/>
+        </map>
+<!--Safeguard 9.4 -->     
+        <map uuid="6725aece-9d08-4f49-89ad-618713ac85d5">
+            <source type="assessment-objective" id-ref="#cisc-009.004_obj"/>
+            <target type="assessment-objective" id-ref="#cm-11_obj.a"/>
+        </map>
+<!--Safeguard 9.5 -->      
+        <map uuid="2545e457-6472-4402-9afd-99055790fca3">
+            <source type="assessment-objective" id-ref="#cisc-009.005_obj"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.a-2"/>
+        </map>
+<!--Safeguard 9.6 -->      
+        <map uuid="2545e457-6472-4402-9afd-99055790fca3">
+            <source type="assessment-objective" id-ref="#cisc-009.006_obj"/>
+            <target type="assessment-objective" id-ref="#si-3_obj.a-1"/>
+        </map>
+        
+        <map uuid="0c6303ca-c90d-4436-ab1f-0258d87cc4d0">
+            <source type="assessment-objective" id-ref="#cisc-009.006_obj"/>
+            <target type="assessment-objective" id-ref="#si-8_obj.a-1"/>
+        </map>
+<!--Safeguard 9.7 -->       
+        <map uuid="239c36e9-de82-465c-9a7f-ac3e5da0fb59">
+            <source type="assessment-objective" id-ref="#cisc-009.007_obj"/>
+            <target type="assessment-objective" id-ref="#si-3_obj.a-1"/>
+        </map>
+        
+        <map uuid="b42d8cd1-867c-4954-abcd-045422d36e88">
+            <source type="assessment-objective" id-ref="#cisc-009.007_obj"/>
+            <target type="assessment-objective" id-ref="#si-8_obj.a-1"/>
+        </map>
+<!--Safeguard 10.1 -->       
+        <map uuid="9f6fbe46-a752-4206-bd68-75800e106402">
+            <source type="assessment-objective" id-ref="#cisc-010.001_obj"/>
+            <target type="assessment-objective" id-ref="#si-3_obj.a-1"/>
+        </map>
+<!--Safeguard 10.2 -->         
+        <map uuid="aefd4a68-15ae-4421-8628-3e828cb5447a">
+            <source type="assessment-objective" id-ref="#cisc-010.002_obj"/>
+            <target type="assessment-objective" id-ref="#si-3_obj.b"/>
+        </map>
+<!--Safeguard 10.3 -->        
+        <map uuid="a8b27148-0ecd-4417-b299-349716401f8b">
+            <source type="assessment-objective" id-ref="#cisc-010.003_obj"/>
+            <target type="assessment-objective" id-ref="#mp-7_obj.a"/>
+        </map>
+<!--Safeguard 10.4 -->        
+        <map uuid="c708f233-2a9b-487e-9660-b317b72a754e">
+            <source type="assessment-objective" id-ref="#cisc-010.004_obj"/>
+            <target type="assessment-objective" id-ref="#mp-7_obj.a"/>
+        </map>
+        
+        <map uuid="930eb413-5989-4e4c-8977-e11c8e5cc667">
+            <source type="assessment-objective" id-ref="#cisc-010.004_obj"/>
+            <target type="assessment-objective" id-ref="#si-3_obj.c.1-2"/>
+        </map>
+<!--Safeguard 10.5 -->       
+        <map uuid="c5af56c3-a788-4bba-be41-759414a9adb5">
+            <source type="assessment-objective" id-ref="#cisc-010.005_obj"/>
+            <target type="assessment-objective" id-ref="#si-16_obj"/>
+        </map>
+<!--Safeguard 10.6 -->      
+        <map uuid="447aec8b-3d6c-47f1-8033-e17fd9bcfa89">
+            <source type="assessment-objective" id-ref="#cisc-010.006_obj"/>
+            <target type="assessment-objective" id-ref="#si-3_obj.b"/>
+        </map>
+<!--Safeguard 10.7 -->       
+        <map uuid="b30e6185-d452-4c48-b4ee-9614bdc12c70">
+            <source type="assessment-objective" id-ref="#cisc-010.007_obj"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.d-2"/>
+        </map>
+<!--Safeguard 11.1 -->     
+        <map uuid="2e4d4ad2-9d8b-4cf5-b131-69b2166cefb9">
+            <source type="assessment-objective" id-ref="#cisc-011.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-2_obj.a.1"/>
+        </map>
+        
+        <map uuid="51e0c831-f436-4e4d-8af0-cbe9a258fbe1">
+            <source type="assessment-objective" id-ref="#cisc-011.001_obj-002"/>
+            <target type="assessment-objective" id-ref="#cp-10_obj-1"/>
+        </map>
+<!--Safeguard 11.2 -->  
+        <map uuid="0185558b-7d2d-451c-99d8-8223bcd70a58">
+            <source type="assessment-objective" id-ref="#cisc-011.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-9_obj.a"/>
+        </map>
+        
+        <map uuid="b424dbe9-2736-4b02-8100-61c617debff6">
+            <source type="assessment-objective" id-ref="#cisc-011.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-9_obj.b"/>
+        </map>
+        
+        <map uuid="d75ac81d-ea4d-4a87-8d40-92e6f5a6bf4b">
+            <source type="assessment-objective" id-ref="#cisc-011.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-10_obj-1"/>
+        </map>
+<!--Safeguard 11.3 -->     
+        <map uuid="e91fc993-b1be-475b-b1e4-1e0b290113e5">
+            <source type="assessment-objective" id-ref="#cisc-011.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-9_obj.d-1"/>
+        </map>
+        
+        <map uuid="e07e6b23-161f-4ab8-9de1-9fa578f71995">
+            <source type="assessment-objective" id-ref="#cisc-011.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-9_obj.d-2"/>
+        </map>
+        
+        <map uuid="2a0def7e-efdd-4264-9d31-6209ca56e40d">
+            <source type="assessment-objective" id-ref="#cisc-011.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-9_obj.d-3"/>
+        </map>
+        
+        <map uuid="09164016-5a08-4a17-a0a2-5260a07f78c6">
+            <source type="assessment-objective" id-ref="#cisc-011.003_obj-002"/>
+            <target type="assessment-objective" id-ref="#cp-9.8_obj"/>
+        </map>
+        
+        <map uuid="2ea2f431-efb9-471e-8f1c-51d5e9ba6250">
+            <source type="assessment-objective" id-ref="#cisc-011.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#sc-28_obj"/>
+        </map>
+<!--Safeguard 11.4 -->        
+        <map uuid="b1631d2a-64bb-4a01-aab8-6cab8f4d0611">
+            <source type="assessment-objective" id-ref="#cisc-011.004_obj"/>
+            <target type="assessment-objective" id-ref="#cp-6_obj.a-1"/>
+        </map>
+        
+        <map uuid="e83163ca-5abe-4e2c-a9b0-7ce003b56b25">
+            <source type="assessment-objective" id-ref="#cisc-011.004_obj"/>
+            <target type="assessment-objective" id-ref="#cp-6.1_obj"/>
+        </map>
+<!--Safeguard 11.5 -->  
+        <map uuid="e83163ca-5abe-4e2c-a9b0-7ce003b56b25">
+            <source type="assessment-objective" id-ref="#cisc-011.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#cp-4_obj.a-1"/>
+        </map>
+        
+        <map uuid="e635e86b-c830-4f52-9b1b-1915d7f8a679">
+            <source type="assessment-objective" id-ref="#cisc-011.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-9.1_obj-1"/>
+        </map>
+        
+        <map uuid="e6cb370e-7816-49d8-9237-75810893c78f">
+            <source type="assessment-objective" id-ref="#cisc-011.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-9.1_obj-2"/>
+        </map>
+<!--Safeguard 12.1 -->       
+        <map uuid="07ad6dd5-f26b-4a82-be23-be6a8e493bd7">
+            <source type="assessment-objective" id-ref="#cisc-012.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8.1_obj-3"/>
+        </map>
+<!--Safeguard 12.2 -->      
+        <map uuid="5102b749-69c1-4995-af19-1c39ae2b13b2">
+            <source type="assessment-objective" id-ref="#cisc-012.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#pl-8_obj.a.1"/>
+        </map>
+        
+        <map uuid="7cf36ca7-c62e-4aa9-8f06-5de9ffd8b029">
+            <source type="assessment-objective" id-ref="#cisc-012.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-7_obj-1"/>
+        </map>
+        
+        <map uuid="8d90b2bc-14fb-4d2f-8923-9f8f4c2fcde5">
+            <source type="assessment-objective" id-ref="#cisc-012.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-7_obj-2"/>
+        </map>
+        
+        <map uuid="6342951b-88b3-4a8d-8fe2-4f5373b69179">
+            <source type="assessment-objective" id-ref="#cisc-012.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-8_obj-2"/>
+        </map>
+        
+        <map uuid="b6c7cf98-2084-4c12-8a48-5fb8f73a5455">
+            <source type="assessment-objective" id-ref="#cisc-012.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.a"/>
+        </map>
+        
+        <map uuid="ecde45f0-78f6-4bdc-8aac-ebeca2ee7ac3">
+            <source type="assessment-objective" id-ref="#cisc-012.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#cp-6_obj.b"/>
+        </map>
+        
+        <map uuid="2ef93ccb-a926-4870-9fa5-91b556add436">
+            <source type="assessment-objective" id-ref="#cisc-012.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#cp-7_obj.c"/>
+        </map>
+        
+        <map uuid="58197d65-dff8-4ffc-8667-6a84e8aec3c3">
+            <source type="assessment-objective" id-ref="#cisc-012.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.c"/>
+        </map>
+<!--Safeguard 12.3 -->        
+        <map uuid="f669b8f4-29e9-4879-8bc3-0fbe89e6ba89">
+            <source type="assessment-objective" id-ref="#cisc-012.003_obj"/>
+            <target type="assessment-objective" id-ref="#cm-6_obj.b"/>
+        </map>
+        
+        <map uuid="d9c17314-fbe1-4c73-a2ea-1dc67bf0a50d">
+            <source type="assessment-objective" id-ref="#cisc-012.003_obj"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.a"/>
+        </map>
+        
+        <map uuid="463042bf-7b59-4fbd-bbd2-779796a67f7d">
+            <source type="assessment-objective" id-ref="#cisc-012.003_obj"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.b-4"/>
+        </map>
+<!--Safeguard 12.4 -->      
+        <map uuid="cbc5997b-92d5-4cf3-a7e0-08ce4d61a21d">
+            <source type="assessment-objective" id-ref="#cisc-012.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#pl-8_obj.a.1"/>
+        </map>
+        
+        <map uuid="0ec0b0df-bf30-4415-90f7-f0d7a6ed1811">
+            <source type="assessment-objective" id-ref="#cisc-012.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-5_obj-1"/>
+        </map>
+<!--Safeguard 12.5 --> 
+        <map uuid="8a164b5e-ee00-41c1-8735-8a17109b7b73">
+            <source type="assessment-objective" id-ref="#cisc-012.005_obj"/>
+            <target type="assessment-objective" id-ref="#ac-2.1_obj"/>
+        </map>
+<!--Safeguard 12.6 -->       
+        <map uuid="85133733-20d3-4f9b-871e-876421e893d5">
+            <source type="assessment-objective" id-ref="#cisc-012.006_obj"/>
+            <target type="assessment-objective" id-ref="#ac-18_obj.a-1"/>
+        </map>
+        
+        <map uuid="e78f7e18-0818-4a95-8624-63023c210014">
+            <source type="assessment-objective" id-ref="#cisc-012.006_obj"/>
+            <target type="assessment-objective" id-ref="#ac-18_obj.a-2"/>
+        </map>
+        
+        <map uuid="9082265b-39e7-4382-9ed1-5aa6bb420591">
+            <source type="assessment-objective" id-ref="#cisc-012.006_obj"/>
+            <target type="assessment-objective" id-ref="#sc-23_obj"/>
+        </map>
+<!--Safeguard 12.7 -->   
+        <map uuid="f66f2312-c577-4ed5-a46d-d78d0bba7d1c">
+            <source type="assessment-objective" id-ref="#cisc-012.007_obj"/>
+            <target type="assessment-objective" id-ref="#ac-17_obj.a-2"/>
+        </map>
+        
+        <map uuid="2207cc61-a4aa-4c3a-9666-13299ce02562">
+            <source type="assessment-objective" id-ref="#cisc-012.007_obj"/>
+            <target type="assessment-objective" id-ref="#ac-17.1_obj-2"/>
+        </map>
+        
+        <map uuid="b63c4bd8-c2e5-4fb9-a386-057a086e629e">
+            <source type="assessment-objective" id-ref="#cisc-012.007_obj"/>
+            <target type="assessment-objective" id-ref="#ac-17.3_obj"/>
+        </map>
+<!--Safeguard 12.8 Unmapped -->     
+<!--Safeguard 13.1 -->
+        <map uuid="2808ca81-7de7-41fd-9f45-38419c76a8fd">
+            <source type="assessment-objective" id-ref="#cisc-013.001_obj"/>
+            <target type="assessment-objective" id-ref="#au-6.1_obj"/>
+        </map>
+        
+        <map uuid="06e5f3c3-bf39-44a6-9bbf-1bbcff6308ac">
+            <source type="assessment-objective" id-ref="#cisc-013.001_obj"/>
+            <target type="assessment-objective" id-ref="#au-7_obj.a-2"/>
+        </map>
+        
+        <map uuid="62c850a3-2c1f-4a03-8bd8-e4e1bf765ca1">
+            <source type="assessment-objective" id-ref="#cisc-013.001_obj"/>
+            <target type="assessment-objective" id-ref="#ir-4.1_obj"/>
+        </map>
+        
+        <map uuid="a7c91ff0-f65f-4ed4-8b49-ac0e41ea93dd">
+            <source type="assessment-objective" id-ref="#cisc-013.001_obj"/>
+            <target type="assessment-objective" id-ref="#si-4.2_obj"/>
+        </map>
+        
+        <map uuid="92a3fc1e-6354-48c2-9ba8-47b9be2ee588">
+            <source type="assessment-objective" id-ref="#cisc-013.001_obj"/>
+            <target type="assessment-objective" id-ref="#si-4.5_obj"/>
+        </map>
+<!--Safeguard 13.2 Unmapped -->
+<!--Safeguard 13.3 -->
+        <map uuid="24fce10d-dd22-4347-b7c2-07156636b6db">
+            <source type="assessment-objective" id-ref="#cisc-013.003_obj"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.1"/>
+        </map>
+        
+        <map uuid="137c2bc3-31db-4747-b016-6f64040fe2ea">
+            <source type="assessment-objective" id-ref="#cisc-013.003_obj"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-1"/>
+        </map>
+        
+        <map uuid="04fb8543-0e3d-4074-a925-c49b753119fd">
+            <source type="assessment-objective" id-ref="#cisc-013.003_obj"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-2"/>
+        </map>
+        
+        <map uuid="ee1eedbd-e246-45be-9262-8a6e903e2677">
+            <source type="assessment-objective" id-ref="#cisc-013.003_obj"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-3"/>
+        </map>
+        
+        <map uuid="3988e80c-c5f4-4bdf-b351-a63eb95d36c3">
+            <source type="assessment-objective" id-ref="#cisc-013.003_obj"/>
+            <target type="assessment-objective" id-ref="#si-4.4_obj.b-1"/>
+        </map>
+        
+        <map uuid="20d70b97-c281-4534-9ca6-ff8edb98d019">
+            <source type="assessment-objective" id-ref="#cisc-013.003_obj"/>
+            <target type="assessment-objective" id-ref="#si-4.4_obj.b-2"/>
+        </map>
+<!--Safeguard 13.4 -->       
+        <map uuid="b1316246-6910-4038-9293-f2851bbfac59">
+            <source type="assessment-objective" id-ref="#cisc-013.004_obj"/>
+            <target type="assessment-objective" id-ref="#ca-9_obj.b-1"/>
+        </map>
+        
+        <map uuid="b1316246-6910-4038-9293-f2851bbfac59">
+            <source type="assessment-objective" id-ref="#cisc-013.004_obj"/>
+            <target type="assessment-objective" id-ref="#ca-9_obj.b-2"/>
+        </map>
+        
+        <map uuid="8859b4b2-ef2d-475e-96e6-41f057e31423">
+            <source type="assessment-objective" id-ref="#cisc-013.004_obj"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.a-2"/>
+        </map>
+        
+        <map uuid="b94ae2a4-2738-4d09-88a5-42581a899388">
+            <source type="assessment-objective" id-ref="#cisc-013.004_obj"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.a-4"/>
+        </map>
+<!--Safeguard 13.5 -->       
+        <map uuid="6a97a4b8-b5e1-40e0-a21e-167b79bf4b79">
+            <source type="assessment-objective" id-ref="#cisc-013.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#ac-17_obj.a-2"/>
+        </map>
+        
+        <map uuid="a9296280-c299-4960-a71d-b9c61811939f">
+            <source type="assessment-objective" id-ref="#cisc-013.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-17_obj.b"/>
+        </map>
+        
+        <map uuid="5985176d-2a71-402d-b9dc-eb6d9f27a874">
+            <source type="assessment-objective" id-ref="#cisc-013.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-17.1_obj-2"/>
+        </map>
+        
+        <map uuid="15d148dd-dc38-42e4-a1a5-a1a94c6a8b65">
+            <source type="assessment-objective" id-ref="#cisc-013.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.2-3"/>
+        </map>
+        
+        <map uuid="78493b60-dadb-4610-947d-3779f7a62a76">
+            <source type="assessment-objective" id-ref="#cisc-013.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#sc-7_obj.c"/>
+        </map>
+<!--Safeguard 13.6 -->     
+        <map uuid="6cd9ef6e-11b9-4e87-b391-7047c516c450">
+            <source type="assessment-objective" id-ref="#cisc-013.006_obj"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.1"/>
+        </map>
+        
+        <map uuid="5a01dba9-ff6c-41d3-8034-1cbe73f984a3">
+            <source type="assessment-objective" id-ref="#cisc-013.006_obj"/>
+            <target type="assessment-objective" id-ref="#si-4.4_obj.b-1"/>
+        </map>
+        
+        <map uuid="85dc8af4-23cd-49aa-ba22-2f378f5939e5">
+            <source type="assessment-objective" id-ref="#cisc-013.006_obj"/>
+            <target type="assessment-objective" id-ref="#si-4.4_obj.b-2"/>
+        </map>
+<!--Safeguard 13.7 Unmapped -->
+<!--Safeguard 13.8 -->
+        <map uuid="af59107b-7282-4ea7-898f-62fd26281555">
+            <source type="assessment-objective" id-ref="#cisc-013.008_obj"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.1"/>
+        </map>
+        
+        <map uuid="80831a41-1a7a-4e6d-b583-930993e3d1cf">
+            <source type="assessment-objective" id-ref="#cisc-013.008_obj"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.b"/>
+        </map>
+        
+        <map uuid="7954d5e1-01bf-4d08-bbf9-15c9887cd46f">
+            <source type="assessment-objective" id-ref="#cisc-013.008_obj"/>
+            <target type="assessment-objective" id-ref="#si-4.4_obj.a-1"/>
+        </map>
+        
+        <map uuid="db7a341e-6b51-41b3-9148-ea802ca9c874">
+            <source type="assessment-objective" id-ref="#cisc-013.008_obj"/>
+            <target type="assessment-objective" id-ref="#si-4.4_obj.b-1"/>
+        </map>
+<!--Safeguard 13.9 -->       
+        <map uuid="ecbe9951-fa08-4181-9323-2462373dec41">
+            <source type="assessment-objective" id-ref="#cisc-013.009_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-6_obj.a"/>
+        </map>
+        
+        <map uuid="e759f851-5e40-4c89-b55e-b94624523b31">
+            <source type="assessment-objective" id-ref="#cisc-013.009_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.b-2"/>
+        </map>
+<!--Safeguard 13.10 -->
+        <map uuid="6596f5ca-2c2f-409a-9718-d2ca52054e12">
+            <source type="assessment-objective" id-ref="#cisc-013.010_obj"/>
+            <target type="assessment-objective" id-ref="#sc-7.8_obj"/>
+        </map>
+<!--Safeguard 13.11 -->    
+        <map uuid="9d133bb0-5e58-4474-b750-a7ea1956ed93">
+            <source type="assessment-objective" id-ref="#cisc-013.011_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.1"/>
+        </map>
+        
+        <map uuid="c6784581-57ad-4f54-a3fa-08ca695098ff">
+            <source type="assessment-objective" id-ref="#cisc-013.011_obj-002"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.1"/>
+        </map>
+        
+        <map uuid="cacf42d4-6b16-4241-a720-c9daacc53bca">
+            <source type="assessment-objective" id-ref="#cisc-013.011_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.e"/>
+        </map>
+<!--Safeguard 14.1 --> 
+        <map uuid="02185671-a68d-4ae8-a31f-88d0bff3e32b">
+            <source type="assessment-objective" id-ref="#cisc-014.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#at-1_obj.a-1"/>
+        </map>
+        
+        <map uuid="fd6f288b-3bab-4f42-86bf-ed78102b0922">
+            <source type="assessment-objective" id-ref="#cisc-014.001_obj-003"/>
+            <target type="assessment-objective" id-ref="#at-1_obj.c.2-1"/>
+        </map>
+        
+        <map uuid="2b74dbd8-cd42-4986-a907-a4e0ea3b8aed">
+            <source type="assessment-objective" id-ref="#cisc-014.001_obj-003"/>
+            <target type="assessment-objective" id-ref="#at-1_obj.c.2-2"/>
+        </map>
+        
+        <map uuid="e95172bb-c53a-4e5e-8068-efec4130210d">
+            <source type="assessment-objective" id-ref="#cisc-014.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#at-2_obj.a.1-1"/>
+        </map>
+        
+        <map uuid="aeafe7bb-5d22-4ba7-ba7d-c98a71a54534">
+            <source type="assessment-objective" id-ref="#cisc-014.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#at-2_obj.a.2-1"/>
+        </map>
+        
+        <map uuid="5cd8501b-1c99-4dd4-a8bb-dd952663a567">
+            <source type="assessment-objective" id-ref="#cisc-014.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-13_obj-1"/>
+        </map>
+<!--Safeguard 14.2 -->        
+        <map uuid="b16ee8ec-d4fa-4bf7-9e85-21f78b140e11">
+            <source type="assessment-objective" id-ref="#cisc-014.002_obj"/>
+            <target type="assessment-objective" id-ref="#at-2.3_obj-1"/>
+        </map>
+<!--Safeguard 14.3 --> 
+        <map uuid="3e6045a3-273b-4e95-a2aa-59441619b5c5">
+            <source type="assessment-objective" id-ref="#cisc-014.003_obj"/>
+            <target type="assessment-objective" id-ref="#at-2_obj.a.1-3"/>
+        </map>
+<!--Safeguard 14.4 -->    
+        <map uuid="7a7ebbb8-c9cc-40b9-86b2-c9b92522e59d">
+            <source type="assessment-objective" id-ref="#cisc-014.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#at-2_obj.a.1-3"/>
+        </map>
+<!--Safeguard 14.5 -->
+        <map uuid="d4d8a462-ca22-4c24-93af-207980432904">
+            <source type="assessment-objective" id-ref="#cisc-014.005_obj"/>
+            <target type="assessment-objective" id-ref="#ac-22_obj.b"/>
+        </map>
+<!--Safeguard 14.6 -->
+        <map uuid="2ba20add-7bb2-46de-86eb-144106a78169">
+            <source type="assessment-objective" id-ref="#cisc-014.006_obj"/>
+            <target type="assessment-objective" id-ref="#at-2_obj.a.1-3"/>
+        </map>
+<!--Safeguard 14.7 -->    
+        <map uuid="f55bd585-2671-4d33-94f0-4f6523cc704e">
+            <source type="assessment-objective" id-ref="#cisc-014.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#at-2_obj.a.1-3"/>
+        </map>
+<!--Safeguard 14.8 -->
+        <map uuid="95ee6690-95c9-4f75-8be0-8e052373c1c8">
+            <source type="assessment-objective" id-ref="#cisc-014.008_obj-001"/>
+            <target type="assessment-objective" id-ref="#at-2_obj.a.1-3"/>
+        </map>
+<!--Safeguard 14.9 -->        
+        <map uuid="865ac92e-1e96-4bf5-8de2-48a0ca8db9fa">
+            <source type="assessment-objective" id-ref="#cisc-014.009_obj"/>
+            <target type="assessment-objective" id-ref="#at-3_obj.a.1-3"/>
+        </map>
+<!--Safeguard 15.1 -->  
+        <map uuid="dac53f9a-7c84-40c6-8cb5-c470477a5344">
+            <source type="assessment-objective" id-ref="#cisc-015.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-30.1_obj-1"/>
+        </map>
+        
+        <map uuid="1d687815-124a-4590-ab97-66fcf7b9679a">
+            <source type="assessment-objective" id-ref="#cisc-015.001_obj-002"/>
+            <target type="assessment-objective" id-ref="#pm-30.1_obj-2"/>
+        </map>
+<!--Safeguard 15.2 -->     
+        <map uuid="4707aee3-f29a-4274-afe5-9254310b3712">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-21_obj.a"/>
+        </map>
+        
+        <map uuid="4707aee3-f29a-4274-afe5-9254310b3712">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#sa-9_obj.a-1"/>
+        </map>
+        
+        <map uuid="4707aee3-f29a-4274-afe5-9254310b3712">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#sa-9_obj.a-3"/>
+        </map>
+        
+        <map uuid="fbd45f76-be1c-4e48-8255-22ae175ef32b">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#sa-9_obj.b-1"/>
+        </map>
+        
+        <map uuid="f322502b-71a0-4518-95d6-6942c6704729">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-9.2_obj"/>
+        </map>
+        
+        <map uuid="34248a22-2b32-4324-92a4-deaa5135b6b1">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-30_obj.a-1"/>
+        </map>
+        
+        <map uuid="c4b1c167-0985-49ba-9b8d-948a56f46cad">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-30_obj.a-7"/>
+        </map>
+        
+        <map uuid="85c1fa99-c51a-4129-83e1-d750ed9d080d">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-003"/>
+            <target type="assessment-objective" id-ref="#pm-30_obj.c"/>
+        </map>
+        
+        <map uuid="e92f6249-1a4e-4183-bb38-dcabc8f75a84">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#sr-1_obj.a-1"/>
+        </map>
+        
+        <map uuid="2e1f10a9-7eac-4406-bb46-8cc757d4aebd">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-003"/>
+            <target type="assessment-objective" id-ref="#sr-1_obj.c.1-1"/>
+        </map>
+        
+        <map uuid="b0496ec6-e5ce-4689-9fdd-684afdcc48c1">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-003"/>
+            <target type="assessment-objective" id-ref="#sr-1_obj.c.1-2"/>
+        </map>
+        
+        <map uuid="ac9a0a3c-3624-4081-a5e9-bfd2ba4a26be">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#ac-20_obj.a.1"/>
+        </map>
+        
+        <map uuid="4a1dcec4-5ad4-4474-8ff4-82a56aaebe45">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#ac-20_obj.a.2"/>
+        </map>
+        
+        <map uuid="80088549-d3d3-4a3f-ade2-5dadf47e3262">
+            <source type="assessment-objective" id-ref="#cisc-015.002_obj-002"/>
+            <target type="assessment-objective" id-ref="#sr-6_obj"/>
+        </map>
+<!--Safeguard 15.3 -->        
+        <map uuid="e121d3f3-9ef3-40f4-836f-33337665c0d0">
+            <source type="assessment-objective" id-ref="#cisc-015.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-20.1_obj.a"/>
+        </map>
+        
+        <map uuid="4ced75c4-dc32-49c1-91cf-3d04c7c83182">
+            <source type="assessment-objective" id-ref="#cisc-015.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-20.2_obj"/>
+        </map>
+        
+        <map uuid="7870e8d7-c89d-487b-ba14-79cfe6f7f76c">
+            <source type="assessment-objective" id-ref="#cisc-015.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#pm-17_obj.a-1"/>
+        </map>
+        
+        <map uuid="2b110f42-4078-4665-9b3a-dab9da9348ba">
+            <source type="assessment-objective" id-ref="#cisc-015.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#sr-5_obj-2"/>
+        </map>
+<!--Safeguard 15.4 -->        
+        <map uuid="f9bcf85f-e758-442f-9219-e7e71639637e">
+            <source type="assessment-objective" id-ref="#cisc-015.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-4_obj.a-1"/>
+        </map>
+        
+        <map uuid="a35354c9-6f4e-40e9-aca6-04567e69d8de">
+            <source type="assessment-objective" id-ref="#cisc-015.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-4_obj.c-1"/>
+        </map>
+        
+        <map uuid="8d5bf92d-e087-477a-9aa9-8126a4f82095">
+            <source type="assessment-objective" id-ref="#cisc-015.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#sr-5_obj-1"/>
+        </map>
+        
+        <map uuid="6c979bd6-df8d-42cc-bd58-7d57ee1a3b69">
+            <source type="assessment-objective" id-ref="#cisc-015.004_obj-003"/>
+            <target type="assessment-objective" id-ref="#sr-6_obj"/>
+        </map>
+<!--Safeguard 15.5 -->        
+        <map uuid="2640ae1e-f616-4c80-abc3-ddf16cb04475">
+            <source type="assessment-objective" id-ref="#cisc-015.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ac-20.1_obj.b"/>
+        </map>
+        
+        <map uuid="90bdbcd6-164d-4e45-8e5d-62a10b5e41ef">
+            <source type="assessment-objective" id-ref="#cisc-015.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#si-4_obj.a.1"/>
+        </map>
+<!--Safeguard 15.6 -->    
+        <map uuid="6e8ce1e5-6e41-4389-a060-c30d77d6c342">
+            <source type="assessment-objective" id-ref="#cisc-015.006_obj"/>
+            <target type="assessment-objective" id-ref="#sr-6_obj"/>
+        </map>
+<!--Safeguard 15.7 Unmapped -->       
+        <map uuid="2fa1663e-46b4-4d49-a324-72b3acdd4d41">
+            <source type="assessment-objective" id-ref="#"/>
+            <target type="assessment-objective" id-ref="#"/>
+        </map>
+<!--Safeguard 16.1 -->      
+        
+        <map uuid="0f1e9fbb-a0ec-4072-b320-33b7b76f8958">
+            <source type="assessment-objective" id-ref="#cisc-016.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-3_obj.a-1"/>
+        </map>
+        
+        <map uuid="8f8c2fc4-b875-4cd6-8f6a-1fa90a6f23a5">
+            <source type="assessment-objective" id-ref="#cisc-016.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-3_obj.d-1"/>
+        </map>
+        
+        <map uuid="9f9dcb93-7517-4fd0-820d-a765bcc7409e">
+            <source type="assessment-objective" id-ref="#cisc-016.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-15_obj.a.1-1"/>
+        </map>
+        
+        <map uuid="69cdceeb-a242-44fa-8927-0f51edc38f0b">
+            <source type="assessment-objective" id-ref="#cisc-016.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-15_obj.a.2-2"/>
+        </map>
+<!--Safeguard 16.2 --> 
+        <map uuid="73986393-9e5d-4cb5-b764-eeb862101b37">
+            <source type="assessment-objective" id-ref="#cisc-016.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ca-5_obj.a"/>
+        </map>
+        
+        <map uuid="93bec363-b3a3-4e02-8951-676d630ee991">
+            <source type="assessment-objective" id-ref="#cisc-016.001_obj-003"/>
+            <target type="assessment-objective" id-ref="#ca-5_obj.b"/>
+        </map>
+        
+        <map uuid="70ff221d-b34e-4f58-9124-9105aa3e78c1">
+            <source type="assessment-objective" id-ref="#cisc-016.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-1_obj.a-1"/>
+        </map>
+        
+        <map uuid="aba720e2-152c-4602-b29f-3945b492c34e">
+            <source type="assessment-objective" id-ref="#cisc-016.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.a-2"/>
+        </map>
+        
+        <map uuid="497baadb-631b-4e24-a474-240a5f0985f4">
+            <source type="assessment-objective" id-ref="#cisc-016.002_obj-003"/>
+            <target type="assessment-objective" id-ref="#ra-7_obj-1"/>
+        </map>
+<!--Safeguard 16.3 -->        
+        <map uuid="2f0c60d5-728d-42ad-bd4e-e785384b76a9">
+            <source type="assessment-objective" id-ref="#cisc-016.003_obj"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.e"/>
+        </map>
+        
+        <map uuid="43e8a604-3bd3-46f3-9e55-b765dcda9dbd">
+            <source type="assessment-objective" id-ref="#cisc-016.003_obj"/>
+            <target type="assessment-objective" id-ref="#si-2_obj.d"/>
+        </map>
+<!--Safeguard 16.4 -->        
+        <map uuid="8f790dcf-0e65-40e9-88f4-7474bc02e5b5">
+            <source type="assessment-objective" id-ref="#cisc-016.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-8_obj.a.2"/>
+        </map>
+<!--Safeguard 16.5 -->        
+        <map uuid="512b9539-d21e-46be-888d-58bcf6f2e440">
+            <source type="assessment-objective" id-ref="#cisc-016.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#sr-11_obj.a-1"/>
+        </map>
+        
+        <map uuid="f1c39067-a677-43cc-9419-9bb80f927fab">
+            <source type="assessment-objective" id-ref="#cisc-016.005_obj-003"/>
+            <target type="assessment-objective" id-ref="#sr-11_obj.a-2"/>
+        </map>
+<!--Safeguard 16.6 -->      
+        <map uuid="0b4b2601-2e9d-4eab-9fc6-4a5c4b58f4a0">
+            <source type="assessment-objective" id-ref="#cisc-016.006_obj-002"/>
+            <target type="assessment-objective" id-ref="#ra-5_obj.d"/>
+        </map>
+<!--Safeguard 16.7 -->       
+        <map uuid="5a993d6f-75f4-4a6b-ad96-4d2ed94e6212">
+            <source type="assessment-objective" id-ref="#cisc-016.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-6_obj.b"/>
+        </map>
+        
+        <map uuid="5a993d6f-75f4-4a6b-ad96-4d2ed94e6212">
+            <source type="assessment-objective" id-ref="#cisc-016.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#cm-7_obj.a"/>
+        </map>
+<!--Safeguard 16.8 Unmapped -->
+<!--Safeguard 16.9 -->
+        <map uuid="6339ab2b-1d2d-4800-85d5-309c449c5753">
+            <source type="assessment-objective" id-ref="#cisc-016.009_obj-001"/>
+            <target type="assessment-objective" id-ref="#at-3_obj.a.1-3"/>
+        </map>
+        
+        <map uuid="f3f15d5c-ef09-4611-a87a-275fe771288a">
+            <source type="assessment-objective" id-ref="#cisc-016.009_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-8_obj-2"/>
+        </map>
+<!--Safeguard 16.10 -->       
+        <map uuid="22b50306-f410-4827-b3fe-d73590a4fb5b">
+            <source type="assessment-objective" id-ref="#cisc-016.010_obj"/>
+            <target type="assessment-objective" id-ref="#pl-8_obj.a.1"/>
+        </map>
+        
+        <map uuid="b234a911-8f10-42aa-a59e-c082e9c230dd">
+            <source type="assessment-objective" id-ref="#cisc-016.010_obj"/>
+            <target type="assessment-objective" id-ref="#sa-8_obj-2"/>
+        </map>
+<!--Safeguard 16.11 -->     
+        <map uuid="29aae8c8-9619-4fe2-9de7-4b856dc2c452">
+            <source type="assessment-objective" id-ref="#cisc-016.011_obj-001"/>
+            <target type="assessment-objective" id-ref="#sa-15_obj.a.1-1"/>
+        </map>
+<!--Safeguard 16.12 -->       
+        <map uuid="9ebb6821-d38f-48aa-93fe-6a63f2656ba6">
+            <source type="assessment-objective" id-ref="#cisc-016.012_obj"/>
+            <target type="assessment-objective" id-ref="#sa-11_obj.a-2"/>
+        </map>
+<!--Safeguard 16.13 Unmapped -->
+<!--Safeguard 16.14 Unmapped -->
+<!--Safeguard 17.1 -->
+        <map uuid="3ba7825a-c3bf-4b0d-9017-a93fc5a1ce44">
+            <source type="assessment-objective" id-ref="#cisc-017.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.b"/>
+        </map>
+        
+        <map uuid="da83f9ea-8ead-4d83-ad6a-7714a8659f93">
+            <source type="assessment-objective" id-ref="#cisc-017.001_obj-002"/>
+            <target type="assessment-objective" id-ref="#ir-7_obj-1"/>
+        </map>
+        
+        <map uuid="0ecd1148-992c-469d-a3e5-e43dce5afb83">
+            <source type="assessment-objective" id-ref="#cisc-017.001_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.10"/>
+        </map>
+<!--Safeguard 17.2 -->    
+        <map uuid="2ea6eaca-3917-4496-bfb8-bf0a86600ec1">
+            <source type="assessment-objective" id-ref="#cisc-017.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-6_obj.a"/>
+        </map>
+     
+        <map uuid="7c2b2f87-074b-4858-bf0a-de3fa4be6979">
+            <source type="assessment-objective" id-ref="#cisc-017.002_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-6.3_obj"/>
+        </map>
+<!--Safeguard 17.3 -->   
+        <map uuid="b58ebc65-3b64-4141-b1e1-49d3169e6d93">
+            <source type="assessment-objective" id-ref="#cisc-017.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-5_obj-2"/>
+        </map>
+        
+        <map uuid="f1908f25-1881-497c-a084-37c97c045298">
+            <source type="assessment-objective" id-ref="#cisc-017.003_obj-002"/>
+            <target type="assessment-objective" id-ref="#ir-6_obj.a"/>
+        </map>
+        
+        <map uuid="89fa7a5b-953c-40f5-9db3-7f7cf7999c01">
+            <source type="assessment-objective" id-ref="#cisc-017.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-6_obj.b"/>
+        </map>
+        
+        <map uuid="5330899d-c155-4709-932f-be9998fb16cb">
+            <source type="assessment-objective" id-ref="#cisc-017.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-6.1_obj"/>
+        </map>
+        
+        <map uuid="9339b51b-f8dd-46a0-85ae-5e374ad5aab9">
+            <source type="assessment-objective" id-ref="#cisc-017.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.1"/>
+        </map>
+        
+        <map uuid="c92aee98-82a9-45ad-89a5-46b6e35126b9">
+            <source type="assessment-objective" id-ref="#cisc-017.003_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.5"/>
+        </map>
+<!--Safeguard 17.4 -->     
+        <map uuid="60fdea01-a3c7-40c4-894a-dc9ebf65e6d9">
+            <source type="assessment-objective" id-ref="#cisc-017.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.a-3"/>
+        </map>
+        
+        <map uuid="39627c1e-0ed4-4644-b004-c0788e83bf60">
+            <source type="assessment-objective" id-ref="#cisc-017.004_obj-003"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.c.2"/>
+        </map>
+        
+        <map uuid="470eadd0-496c-4b08-bb16-06ae95d42889">
+            <source type="assessment-objective" id-ref="#cisc-017.004_obj-003"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.c.2-2"/>
+        </map>
+        
+        <map uuid="4b7539de-e92b-496f-b282-18ea694894dd">
+            <source type="assessment-objective" id-ref="#cisc-017.004_obj-002"/>
+            <target type="assessment-objective" id-ref="#ir-6_obj.a"/>
+        </map>
+        
+        <map uuid="86950abf-530d-4a50-9d4d-c1172cfc15ef">
+            <source type="assessment-objective" id-ref="#cisc-017.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-6.1_obj"/>
+        </map>
+        
+        <map uuid="35a1c0a2-66f0-471d-babf-a76b72cfaa67">
+            <source type="assessment-objective" id-ref="#cisc-017.004_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.1"/>
+        </map>
+        
+        <map uuid="375eea16-b819-4c0f-b28b-0727e1fc0e41">
+            <source type="assessment-objective" id-ref="#cisc-017.004_obj-002"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.10"/>
+        </map>
+<!--Safeguard 17.5 -->       
+        <map uuid="4ebc2b67-67eb-45c7-bc98-494e3657d88d">
+            <source type="assessment-objective" id-ref="#cisc-017.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.a-3"/>
+        </map>
+        
+        <map uuid="4c6bb39b-5fd4-4412-b5a4-9cbcce96d863">
+            <source type="assessment-objective" id-ref="#cisc-017.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.a.1.a-3"/>
+        </map>
+        
+        <map uuid="cca15e09-2616-4baf-ab24-b10d500dbadf">
+            <source type="assessment-objective" id-ref="#cisc-017.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.a.1.a-4"/>
+        </map>
+        
+        <map uuid="58f48c74-0c72-4da4-aa38-a434350b8b32">
+            <source type="assessment-objective" id-ref="#cisc-017.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.b"/>
+        </map>
+        
+        <map uuid="423f5f3d-9e45-4553-8ee6-9d875dd888d7">
+            <source type="assessment-objective" id-ref="#cisc-017.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.c.2-1"/>
+        </map>
+        
+        <map uuid="6874e923-32d2-4519-bf07-aac602dd282f">
+            <source type="assessment-objective" id-ref="#cisc-017.005_obj-002"/>
+            <target type="assessment-objective" id-ref="#ir-1_obj.c.2-2"/>
+        </map>
+        
+        <map uuid="dde0a3fa-92b0-4e74-879f-149acbb15030">
+            <source type="assessment-objective" id-ref="#cisc-017.005_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.10"/>
+        </map>
+<!--Safeguard 17.6 -->       
+        <map uuid="f3daf1e7-64df-497d-8ae6-af51219f1b88">
+            <source type="assessment-objective" id-ref="#cisc-017.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#cp-8_obj"/>
+        </map>
+        
+        <map uuid="d2f79472-f187-4ec1-9697-c92c4d5f7075">
+            <source type="assessment-objective" id-ref="#cisc-017.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.7"/>
+        </map>
+        
+        <map uuid="8819142a-b42a-4408-97ac-7097c9cd5453">
+            <source type="assessment-objective" id-ref="#cisc-017.006_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.8"/>
+        </map>
+<!--Safeguard 17.7 --> 
+        <map uuid="be033fa6-9119-461a-be49-4906a4ec93ff">
+            <source type="assessment-objective" id-ref="#cisc-017.007_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-3_obj"/>
+        </map>
+<!--Safeguard 17.8 -->   
+        <map uuid="e4a063d2-3c3a-4cb2-9b65-8390bed5abff">
+            <source type="assessment-objective" id-ref="#cisc-017.008_obj"/>
+            <target type="assessment-objective" id-ref="#ir-4_obj.c"/>
+        </map>
+<!--Safeguard 17.9 --> 
+        <map uuid="c3a9a3df-bd87-46b4-9699-18134dba1f4d">
+            <source type="assessment-objective" id-ref="#cisc-017.009_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-6_obj.a"/>
+        </map>
+<!--Safeguard 17.9 -->        
+        <map uuid="4a94f083-a5aa-42b7-af01-0fe8c102db12">
+            <source type="assessment-objective" id-ref="#cisc-017.009_obj-001"/>
+            <target type="assessment-objective" id-ref="#ir-8_obj.a.5"/>
+        </map>
+<!--Control 18 Unmapped -->   
+  
+    </mapping>
+</mapping-collection>
